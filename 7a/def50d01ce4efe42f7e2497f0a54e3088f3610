@@ -1,0 +1,14 @@
+vllm_ascend/attention/sfa_hisparse.py
+  h_907d6dcf3dc57f 703,740
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7adef50d01ce4efe42f7e2497f0a54e3088f3610",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
