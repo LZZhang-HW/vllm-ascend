@@ -1,0 +1,827 @@
+.github/CODEOWNERS
+  s_db502d23dd28d1::t_be6d825d55ab0e 46-47,51,108,131,193,233-238,246,291
+.github/agent-review/L2/doc-quality/checklist.md
+  s_db502d23dd28d1::t_9356e5bfa10bcb 11-15
+.github/agent-review/L2/feature-guide/checklist.md
+  s_db502d23dd28d1::t_d516b9b6aa5e9b 1-13
+.github/agent-review/L2/model-tutorial/checklist.md
+  s_db502d23dd28d1::t_0721c4b07b370f 1-20
+.github/agent-review/L2/tilelang/checklist.md
+  s_db502d23dd28d1::t_ce27c46e7866f0 1-56
+.github/agent-review/allowlist.txt
+  s_db502d23dd28d1::t_1dcaf01d7d6da6 5-6,20
+.github/agent-review/context/architecture.md
+  s_db502d23dd28d1::t_05087d22c843d8 30
+.github/agent-review/domains.yaml
+  s_db502d23dd28d1::t_b7e4d5df127bcf 16-17,19-28,36,81-89
+.github/workflows/_build_csrc_cache.yaml
+  s_db502d23dd28d1::t_3883ae5dfcd8cd 91-93,250
+.github/workflows/_collect_build_info.yaml
+  s_db502d23dd28d1::t_4b76c9e832f5b5 78-80,89-91
+.github/workflows/_e2e_profile_parse.yaml
+  s_db502d23dd28d1::t_6e62344bc2bfe4 29-31,45-47,50,89,139
+.github/workflows/_ensure_csrc_cache.yaml
+  s_db502d23dd28d1::t_b882d60f658647 51-57,76-78,90-91,179,182-183,209,222,235,248
+.github/workflows/_nightly_image_build.yaml
+  s_db502d23dd28d1::t_1dcc8e1880fe8d 111-113
+.github/workflows/_schedule_ai_review_image_build.yaml
+  s_db502d23dd28d1::t_5aa1cf94e10efc 11-15
+.github/workflows/_selected_tests.yaml
+  s_db502d23dd28d1::t_9bff2182120c94 93-98
+.github/workflows/_selected_tests_upstream.yaml
+  s_db502d23dd28d1::t_08a73594e2799d 60-67,89-91,108,181
+.github/workflows/ai_review.yml
+  s_db502d23dd28d1::t_5dc20b13e71d9f 93-101
+.github/workflows/bot_merge_conflict.yaml
+  s_db502d23dd28d1::t_3f05a9a76ab8a6 16-18,21-23
+.github/workflows/nightly_image_build.yaml
+  s_db502d23dd28d1::t_800ca792fa9e76 56-58
+.github/workflows/pr_download_command.yml
+  s_db502d23dd28d1::t_ee6ae9dd283104 67-71
+.github/workflows/pr_nightly_command.yml
+  s_db502d23dd28d1::t_5c2a67c04ec9cf 57-58,103-112,249,376-377,409-412,469,561-586,713-715
+.github/workflows/pr_refresh_ci_gate.yaml
+  s_db502d23dd28d1::t_3255c2647f6e79 74-76
+.github/workflows/pr_supplement_new_tests.yaml
+  s_db502d23dd28d1::t_e3c2e53ed61667 12-17,27-30,115-158,162,195
+.github/workflows/pr_test.yaml
+  s_db502d23dd28d1::t_8d4dc492d72832 66-75,114-117,473-477,645,948-949,1257-1262,1264,1266,1276-1277
+.github/workflows/push_build_csrc_cache.yaml
+  s_db502d23dd28d1::t_3f84ee7893382b 32,43-45,79-87
+.github/workflows/schedule_e2e_upstream_test.yaml
+  s_db502d23dd28d1::t_cee7fb416b5f73 51-53,84,141,210,264,321,373
+.github/workflows/schedule_lint_image_build.yaml
+  s_db502d23dd28d1::t_5f75fad017c532 20-22
+.github/workflows/schedule_main2main.yaml
+  s_db502d23dd28d1::t_6196b3aff61819 31,33-37,77,118,147-154,171,173,180,185-186,188,220-222,262-272,420-423,432,436-479,589-592,622-627,633-650
+.github/workflows/schedule_nightly_image_build_with_base.yaml
+  s_db502d23dd28d1::t_1cb5c2f710b17d 75-79,135-137,155
+.github/workflows/schedule_nightly_test_a2.yaml
+  s_db502d23dd28d1::t_4fa91be4119a77 289-290,479-482
+.github/workflows/schedule_release_code_and_wheel.yml
+  s_db502d23dd28d1::t_f43e8fdef212d0 42-44
+.github/workflows/schedule_test_coverage.yaml
+  s_db502d23dd28d1::t_3922166000df50 45-51,55-60
+.github/workflows/scripts/ai_review.py
+  s_db502d23dd28d1::t_3e57c2e4fdb616 340-342,492-496,512,517-519,715,719-723,726-729,732-742,1169
+.github/workflows/scripts/csrc_cache_targets.json
+  s_db502d23dd28d1::t_c9e500f617c11b 7,23,31,39,47,55,63,71,79,87,95,103
+.github/workflows/scripts/estimated_times.yaml
+  s_db502d23dd28d1::t_e83813f299e04c 12,43,142,198-199
+.github/workflows/scripts/resolve_csrc_cache_targets.py
+  s_db502d23dd28d1::t_50512a51dbc01f 25-35,49-78,85-87,95-102,116,120,124
+.github/workflows/scripts/resolve_nightly_tests.py
+  s_db502d23dd28d1::t_503456d812553b 5,54-108,170-189,196-202,212-219,224-225
+.github/workflows/scripts/test_ai_review.py
+  s_db502d23dd28d1::t_4ae3be3975e043 224,234,237,250-258,288-289,301-304,324-330,424
+.github/workflows/scripts/test_config.yaml
+  s_db502d23dd28d1::t_d57da07c44e0d7 47,52,126,130-132
+.github/workflows/scripts/test_selector.py
+  s_db502d23dd28d1::t_5f14d252c6e32e 2003-2011
+.github/workflows/slash_command_dispatch.yml
+  s_db502d23dd28d1::t_5a4dd78a3164d0 24-26,29-32
+AGENTS.md
+  s_db502d23dd28d1::t_5683ef47ef4fe6 19,135-149
+CMakeLists.txt
+  s_db502d23dd28d1::t_d9a98dc151f85f 22-24
+README.md
+  s_db502d23dd28d1::t_cc9454b6274785 15,68-71,79
+README.zh.md
+  s_db502d23dd28d1::t_63d4f281195571 15,70-73,81
+csrc/aclnn_torch_adapter/op_api_common.h
+  s_db502d23dd28d1::t_a8d1ca8728eb17 739-740,744
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_parallel_plan.h
+  s_db502d23dd28d1::t_cdc3c4b8d10c57 95
+csrc/attention/compressor_metadata/op_kernel/compressor_metadata.h
+  s_db502d23dd28d1::t_c3958081e4c41f 259-262
+csrc/attention/hisparse_resolve_residency/op_kernel/arch22/hisparse_resolver_kernel.h
+  s_db502d23dd28d1::t_a3516da0dce53d 16-17,25-30,70-75,78,140-173,176-177,181,184-186,189,195-212,216-221,240-284,291-293,296-298,300-302,310,316,333-334,432,508-515,713,721,771-834,889,891-892,901,903,905-906,909-910,913-914,916,919-924,931,934,936,975-993,996-1009,1016-1048,1072-1080,1096-1105,1174,1182,1198,1200,1202-1207,1213,1218-1221,1226,1229-1230,1232,1249-1256,1259-1287,1289-1309,1312-1360,1363-1367,1382,1387-1389,1391,1393-1422,1424,1438-1439,1442-1446,1457,1516-1518,1520-1567,1600,1610-1611,1643,1686,1688-1689,1692-1694
+csrc/attention/hisparse_resolve_residency/op_kernel/resolver_scratch.h
+  s_db502d23dd28d1::t_0e79f247cff34b 40-45,47-50,57-64,67-68,71-109,111
+csrc/attention/sparse_attn_sharedkv_metadata/op_kernel_aicpu/sparse_attn_sharedkv_metadata_aicpu.cpp
+  s_db502d23dd28d1::t_c04905de900e7e 944-946,952-953
+csrc/mc2/dispatch_ffn_combine/dispatch_ffn_combine_torch_adpt.h
+  s_db502d23dd28d1::t_ff925e338cbc5c 20,89,92
+csrc/mla_preprocess/mla_preprocess_torch_adpt.h
+  s_db502d23dd28d1::t_c34914a9479760 109
+csrc/mla_preprocess/op_host/mla_preprocess_tiling.h
+  s_db502d23dd28d1::t_130156ed72dfb2 232,309,312,341,522-524,526
+csrc/torch_binding.cpp
+  s_db502d23dd28d1::t_91ae41e8cbe291 598-599,626,634,683-684,710,718,3023-3024,3028-3029,3032,3036-3037,3040,3048-3049,3319,3323-3324
+csrc/torch_binding_meta.cpp
+  s_db502d23dd28d1::t_18cb49f2b2c504 51-54,56-58,60-63,89-93,217,229-230,234,1811,1813
+docs/hooks/nav_titles.py
+  s_db502d23dd28d1::t_ded8f9fc240978 1,3-4,6-8,10-11,56-59,165-168,280-283,299,303-304,306,308,311-312,316,324
+docs/source/community/ai-review.md
+  s_db502d23dd28d1::t_b130c499463400 32,46,62,84
+docs/source/community/index.md
+  s_db502d23dd28d1::t_774ec317fd3feb 20-23
+docs/source/community/slash-commands.md
+  s_db502d23dd28d1::t_fba32d42b5856d 314-315,320-321,366-368,370
+docs/source/developer_guide/Design_Documents/index.md
+  s_db502d23dd28d1::t_4e2a19383f40b3 8
+docs/source/developer_guide/Design_Documents/tilelang_jit_warmup.md
+  s_db502d23dd28d1::t_c3605711e7f490 1-161
+docs/source/developer_guide/contribution/contributing_tilelang_operators.md
+  s_db502d23dd28d1::t_52efd015357bf1 9,12-13,35,69,81,85,109,145-156,169-170,173-175,208,210,213,219,222-224
+docs/source/developer_guide/contribution/dependency_version_management.md
+  s_db502d23dd28d1::t_f2ac1be5c6a3ba 5,11-13,15,36-39,41-42,45-46,55-58,67-70,155-156
+docs/source/developer_guide/contribution/doc_writing.md
+  s_db502d23dd28d1::t_1ac144e77c2b5b 18-28
+docs/source/developer_guide/index.md
+  s_db502d23dd28d1::t_2410cb8e39095f 22
+docs/source/index.md
+  s_db502d23dd28d1::t_9ab688c70559a1 31-32
+docs/source/locale/zh_CN/LC_MESSAGES/community/ai-review.po
+  s_db502d23dd28d1::t_5f4bf679f98458 209-211,214-215,250-312,314-315,319-320,323-326
+docs/source/locale/zh_CN/LC_MESSAGES/community/contributors.po
+  s_db502d23dd28d1::t_2f79c0fddf8cf0 41-7533,7535-7537,7539-7541,7543-7928
+docs/source/locale/zh_CN/LC_MESSAGES/community/index.po
+  s_db502d23dd28d1::t_7ae69395821dd0 60-67
+docs/source/locale/zh_CN/LC_MESSAGES/community/slash-commands.po
+  s_db502d23dd28d1::t_83dced4776111b 155,158-159,512-513,515-516,529-530,533,537-539,571-573,575-576,578-579
+docs/source/locale/zh_CN/LC_MESSAGES/community/versioning_policy.po
+  s_db502d23dd28d1::t_5803c899e689d3 862-870
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/Design_Documents/balance_schedule_refactor.po
+  s_db502d23dd28d1::t_92d0e6f4032d34 768-814
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/Design_Documents/context_parallel.po
+  s_db502d23dd28d1::t_0219194a3a0d5f 477-487
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/Design_Documents/disaggregated_prefill.po
+  s_db502d23dd28d1::t_21592469f051ca 519-552
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/contributing_tilelang_operators.po
+  s_db502d23dd28d1::t_265bd70e440615 1-480
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/dependency_version_management.po
+  s_db502d23dd28d1::t_158220ab15d3f2 27,30,39,43,48,52-57,71,75,152-157,201-229
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/nightly_ci_test.po
+  s_db502d23dd28d1::t_b7f7ec578c3826 833-839,841-926,932,935-937,941,943-944,946-947,950-960,963-965,967-1132
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/contribution/testing.po
+  s_db502d23dd28d1::t_38a9fc62f9a7fb 655-667
+docs/source/locale/zh_CN/LC_MESSAGES/developer_guide/index.po
+  s_db502d23dd28d1::t_8fe4abde716d1c 92-98
+docs/source/locale/zh_CN/LC_MESSAGES/faqs.po
+  s_db502d23dd28d1::t_293bbbb06dca49 687-733
+docs/source/locale/zh_CN/LC_MESSAGES/index.po
+  s_db502d23dd28d1::t_8556e377b41f8b 93-97
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/features/pd_colocated_mooncake_multi_instance.po
+  s_db502d23dd28d1::t_7f8134b5ee91a5 285-382
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/features/pd_disaggregation_mooncake_multi_node.po
+  s_db502d23dd28d1::t_220eb3cef9ae92 1185-1265
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/features/pd_disaggregation_mooncake_single_node.po
+  s_db502d23dd28d1::t_611df51532c7e8 266-294
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/DeepSeek-V4.1-Flash.po
+  s_db502d23dd28d1::t_17982a306cd133 1711-2634,2643-2646,2657-2668,2671-2672,2674,2676
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/GLM5.2.po
+  s_db502d23dd28d1::t_fef3e4b0c80727 2425-2438
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/GLM5.3-Flash.po
+  s_db502d23dd28d1::t_429031e2698dfc 2031-2208
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/GLM5.po
+  s_db502d23dd28d1::t_1f2293f7a07c2c 457-461,466-468,920-928
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Kimi-K2.6.po
+  s_db502d23dd28d1::t_68bfe0b5183100 650-664
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Kimi-K3.1-Pro.po
+  s_db502d23dd28d1::t_e478f704d4881e 1800-1807
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/MiniMax-M3.1-Flash.po
+  s_db502d23dd28d1::t_5e7a139d12e4c1 2278-2329
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Qwen3.6-35B-A3B.po
+  s_db502d23dd28d1::t_4ff582f2e76ce4 684-989
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Qwen3.8-27B.po
+  s_db502d23dd28d1::t_c9d5de537478df 887-917
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/additional_config.po
+  s_db502d23dd28d1::t_fa1d3435329877 492-493,1215-1482
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/configuration/runtime_config.po
+  s_db502d23dd28d1::t_acfbed5f937e65 101-103,105-106,112-113,134-135,413-428
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/Fine_grained_TP.po
+  s_db502d23dd28d1::t_9656b85fc69afb 110-111,113-115,195-203,205-210,771-814
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/context_parallel.po
+  s_db502d23dd28d1::t_1de4e048211051 425-475
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/expert_parallelism_load_balancer.po
+  s_db502d23dd28d1::t_821808d276dfd1 176-181,189-190,195-196,270-271,383-384,605-667
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/graph_mode.po
+  s_db502d23dd28d1::t_b8caa8a87bbc81 708-728
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/hisparse.po
+  s_db502d23dd28d1::t_8cfb3d1cc93b91 260-365
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/index.po
+  s_db502d23dd28d1::t_1728ce84b41809 29-31
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/kv_cache_pool_ascend_store.po
+  s_db502d23dd28d1::t_5c817c84d9593d 2207-2408
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/kvpp.po
+  s_db502d23dd28d1::t_8cb02cf1690d83 24-41,535-566
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/mooncake_hybrid_attention.po
+  s_db502d23dd28d1::t_961803ae77618c 389-393
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/mooncake_layerwise_adaptation_and_optimization.po
+  s_db502d23dd28d1::t_c3a95fcc523ca4 390-396
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/mooncake_sfa_v2.po
+  s_db502d23dd28d1::t_6a8752bcd5b062 1-298
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/quantization.po
+  s_db502d23dd28d1::t_f846ec60929eaf 206-277,279-281
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/qwen_shared_ple.po
+  s_db502d23dd28d1::t_7cfe485ba79de6 1-376
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/rl.po
+  s_db502d23dd28d1::t_a20f1a492ebb7d 1059-1131
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/sequence_parallelism.po
+  s_db502d23dd28d1::t_de8a2358b74e4c 201-203,205-208,211-214,216-217,221,224-225,229,231,236,238-239,241-245,247-248,250-253,255-256,258-261,264-267,269-272,275-279,281-282,284-287,289-290,292-295,298-300,302-303,305-306,309-312,314-315,317-318,322-325,328-331,335-339,343,345-346
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/speculative_decoding.po
+  s_db502d23dd28d1::t_e5ae70438eb91a 30-31,33-34,37-39,42-43,45-46,48-49,51-52,54-55,57-58,60-61,64-66,69-70,72-73,75-76,79-81,84-85,87,89-90,93-96,98-99,102-103,105,107-108,110-111,114-116,118-120,123-124,126-127,130-131,133-134,136-137,139-140,142-143,146-147,149-150,152-153,155-156,158-159,162-163,165-166,169-171,173-175,177-178,181-182,184-185,187-188,191-192,194-195,197-198,201-203,205-207,210-211,213-214,216-217,220-222,224-226,229-231,233-235,237-238,241-244,246-249,252-256,258-262,265-267,269-270,273-274,276-277,280-285,287-292,295-298,300-303,305-306,308-309,312-313,315,317-318,321-322,324-325,328-329,331-332,334-335,338-339,341-342,345-346,348-349,351-352,355-357,360-362,365-366,368-369,372-373,375-376,378-379,382-383,385-386,388-389,392-396,398-402,404-405,408-410,413-415,417-419,421-422,425-428,430-432,434-435,437-438,441-443,446-447,449-450,453-455,457-458,460-461,464-466,468-470,473-474,477-478,482-486,488-491,493-494,497-499,501-503,505-506,509-513,515-518,521-524,526-529,532-536,538-545,548-550,552-554,557-559,562-564,566-568,570-571,574-576,579-580,582-583,585-586,588-589,592-594,596-597,600-602,604,607-609,611-612,615-617,619-620
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/support_matrix/structured_decisions_models.po
+  s_db502d23dd28d1::t_0becb0df889ac8 1-165
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/support_matrix/supported_models.po
+  s_db502d23dd28d1::t_ac6493b592c2dc 183-188
+docs/source/stylesheets/extra.css
+  s_db502d23dd28d1::t_51661ef99be5ba 3-14
+docs/source/tutorials/models/MiniMax-M3.1-Flash.md
+  s_db502d23dd28d1::t_2bf29522340b75 31,36,38,47-50,61,63,68,79,84,86,91,102,195,199,203,208,307,350,361,435,530,532,543,566-567,570,573,578-581,583-585,589,593,600,613,661,664,670,684-687,703,760,763-764,767,773,796,855,858-859,862,868,937-938,966,984,987,996,1040,1082,1086,1088,1090-1091,1100,1143,1185,1189,1191,1193-1194,1203,1268,1280,1393,1446,1453-1455,1457,1469,1473,1480,1493,1558,1566,1572,1598,1672,1675-1676,1684,1690,1716,1792,1795-1796,1804,1810,1846-1847,1894,1912,1915,1929,1972,2034,2038,2040,2042-2043,2057,2099,2161,2165,2167,2169-2170,2184,2313,2324,2332,2334,2351-2353,2355,2357,2361,2363,2365,2379,2390,2401,2404,2472,2503,2506,2590,2639,2685,2688,2697,2741,2784,2791,2802,2845,2888,2895,2906,2929,2938,2962,2988,3079,3084,3155
+docs/source/tutorials/models/Qwen3.5-397B-A17B.md
+  s_db502d23dd28d1::t_46db41a6c0c62b 15,421,495,605,682,684,733,772-773,797,829-830,834,843,852,883-884,904,937-939,944,1137-1138,1140,1144-1145,1150-1560,1710,1713-1716,1772
+docs/source/tutorials/models/Qwen3.6-35B-A3B.md
+  s_db502d23dd28d1::t_c442eaaa05cf70 825-1158,1220-1221
+docs/source/tutorials/models/Qwen3.8-27B.md
+  s_db502d23dd28d1::t_20babf9aa95c1c 899-904
+docs/source/tutorials/models/Qwen4-35B-A3B.md
+  s_db502d23dd28d1::t_5c773cb996719e 1-919
+docs/source/user_guide/configuration/additional_config.md
+  s_db502d23dd28d1::t_2e280ac67f0ea7 203
+docs/source/user_guide/configuration/env_vars.md
+  s_db502d23dd28d1::t_8249a0e02e9541 9-16
+docs/source/user_guide/configuration/runtime_config.md
+  s_db502d23dd28d1::t_c1e1804df40f62 36-37
+docs/source/user_guide/feature_guide/expert_parallelism_load_balancer.md
+  s_db502d23dd28d1::t_06b2cd55ed00d7 208-210
+docs/source/user_guide/feature_guide/kvpp.md
+  s_db502d23dd28d1::t_e2d1b7edc4baec 3-11
+docs/source/user_guide/feature_guide/layerwise_and_sparse_kv_cache_offloading.md
+  s_db502d23dd28d1::t_c90bf9ea0611d7 32,73-75,122-129
+docs/source/user_guide/feature_guide/runtime_guard.md
+  s_db502d23dd28d1::t_3f629425540c5d 42,90-92,158
+docs/source/user_guide/feature_guide/shared_engram.md
+  s_db502d23dd28d1::t_68e15e027b6764 4,14,54,64,104,112,145,165,167,190-223
+docs/source/user_guide/feature_guide/shared_engram_rdma.md
+  s_db502d23dd28d1::t_6399b63998b91e 21,23,56,63,73,87-115
+docs/source/user_guide/support_matrix/structured_decisions_models.md
+  s_db502d23dd28d1::t_e2b82a2ee7d738 20-31
+docs/source/user_guide/support_matrix/supported_models.md
+  s_db502d23dd28d1::t_c18f0253f70fea 118,129,142,151
+examples/disaggregated_prefill_v1/load_balance_proxy_layerwise_server_example.py
+  s_db502d23dd28d1::t_22de77caf53058 104,167-172,174,215-220,650-654,658-662,681-691,694-695,740-749,751-754,756-776,790-794,808-813,821-831
+examples/disaggregated_prefill_v1/load_balance_proxy_server_example.py
+  s_db502d23dd28d1::t_158ecf02e7e021 199-204,206,302-306,785-790,795-797,1248-1250,1255,1272-1276,1289-1293,1321-1322,1325-1335,1341-1344,1397-1406,1408-1411,1413-1434,1443-1446,1455-1460,1466-1473,1483-1493
+examples/epd_disaggregated/epd_disaggregated_guide.md
+  s_db502d23dd28d1::t_78d35496969dad 115
+examples/epd_disaggregated/epd_load_balance_proxy_layerwise_server_example.py
+  s_db502d23dd28d1::t_6a5f93136f4926 92-96,112,115,306-311,516-517,519-545,553,577,625,887-888,890,942-943,945
+examples/kvpool_envcheck/kvpool_envcheck.py
+  s_db502d23dd28d1::t_d7b430afb1d0c4 451-461,519,1192,1255-1264
+examples/rfork/rfork_planner.py
+  s_db502d23dd28d1::t_e1cb7e0f89f250 437-439,441
+mkdocs.yml
+  s_db502d23dd28d1::t_cab425b6aa48be 91,210-211,242,361,401
+pyproject.toml
+  s_db502d23dd28d1::t_8c4eb6d8feb19e 21-22,34-35
+recipes/models/OpenGVLab/InternVL3_5-241B-A28B.yaml
+  s_db502d23dd28d1::t_5c6017156a5e56 52,68,118
+recipes/models/OpenGVLab/InternVL3_5-38B.yaml
+  s_db502d23dd28d1::t_9baa680e199ea0 48,64,114
+recipes/models/Qwen/Qwen3-Coder-30B-A3B-Instruct.yaml
+  s_db502d23dd28d1::t_8021d28680621f 39,54
+recipes/overlays/MiniMaxAI/MiniMax-M2.7.yaml
+  s_db502d23dd28d1::t_4bd88443a05626 6,47,51,155,158,161
+recipes/overlays/MiniMaxAI/MiniMax-M3.1-Flash.yaml
+  s_db502d23dd28d1::t_b63ceef0330a92 71,116,159
+recipes/overlays/MiniMaxAI/MiniMax-M3.yaml
+  s_db502d23dd28d1::t_a49017a2b1a8db 5,42,87,137,188,239
+recipes/overlays/PaddlePaddle/PaddleOCR-VL.yaml
+  s_db502d23dd28d1::t_08c11807287dd5 4
+recipes/overlays/Qwen/Qwen3-30B-A3B.yaml
+  s_db502d23dd28d1::t_bd21dcffb2190d 5
+recipes/overlays/Qwen/Qwen3-Next-80B-A3B-Instruct.yaml
+  s_db502d23dd28d1::t_5c656141f17fe6 8
+recipes/overlays/Qwen/Qwen3-VL-235B-A22B-Instruct.yaml
+  s_db502d23dd28d1::t_af4b3e8be9a88e 9
+recipes/overlays/Qwen/Qwen3.5-27B.yaml
+  s_db502d23dd28d1::t_83d6f8570a2efb 114,177
+recipes/overlays/Qwen/Qwen3.5-397B-A17B.yaml
+  s_db502d23dd28d1::t_cb7f24e1df782a 5,96,157,422-423
+recipes/overlays/Qwen/Qwen3.6-27B.yaml
+  s_db502d23dd28d1::t_d4f60344ca9e63 5,65
+recipes/overlays/Qwen/Qwen3.6-35B-A3B.yaml
+  s_db502d23dd28d1::t_f7c406a5f71fed 71,124,176
+recipes/overlays/Qwen/Qwen3.8-27B.yaml
+  s_db502d23dd28d1::t_eee224a4794044 5
+recipes/overlays/Qwen/Qwen3.8-Flash-Next.yaml
+  s_db502d23dd28d1::t_e50f0a8c2df664 74,197,1094-1096
+recipes/overlays/Qwen/Qwen4-35B-A3B.yaml
+  s_db502d23dd28d1::t_6f7ace6d1c4a78 1-177
+recipes/overlays/deepseek-ai/DeepSeek-V3.1.yaml
+  s_db502d23dd28d1::t_adada0461cdf9b 25
+recipes/overlays/deepseek-ai/DeepSeek-V4-Flash.yaml
+  s_db502d23dd28d1::t_943010492a0527 5,65
+recipes/overlays/deepseek-ai/DeepSeek-V4-Pro.yaml
+  s_db502d23dd28d1::t_68f5f20ffdd209 156,262
+recipes/overlays/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+  s_db502d23dd28d1::t_175949210566c1 19-21,24-35,106,112,139,145-148,163-165,235-238,253-266,272-273,275-280,284-289,303-308,316-317,328,333-335,341-346,368-370,372
+recipes/overlays/moonshotai/Kimi-K2.6.yaml
+  s_db502d23dd28d1::t_85b5939b3ac0f4 24,186
+recipes/overlays/moonshotai/Kimi-K2.7-Code.yaml
+  s_db502d23dd28d1::t_31fca41b6077de 68-69,367
+recipes/overlays/moonshotai/Kimi-K3.yaml
+  s_db502d23dd28d1::t_65b3c04903db6f 5
+recipes/overlays/tencent/Hy3-preview.yaml
+  s_db502d23dd28d1::t_a4d354bb04adeb 2-3,8-9,80-81
+recipes/overlays/zai-org/GLM-5.2.yaml
+  s_db502d23dd28d1::t_fe44cb063713b2 32
+recipes/overlays/zai-org/GLM-5.3-Flash.yaml
+  s_db502d23dd28d1::t_2a7f7138116dd8 83,131
+recipes/overlays/zai-org/GLM-5.3.yaml
+  s_db502d23dd28d1::t_9ed71c3dccf474 74
+release_notes/fragments/21246.yaml
+  s_db502d23dd28d1::t_953de340235404 1-4
+release_notes/fragments/23557.yaml
+  s_db502d23dd28d1::t_16777346b64e0e 1-4
+release_notes/fragments/23903.yaml
+  s_db502d23dd28d1::t_757127520849c7 1-9
+release_notes/fragments/23961.yaml
+  s_db502d23dd28d1::t_5ae5cd23c6d1d1 1-24
+release_notes/fragments/23968.yaml
+  s_db502d23dd28d1::t_6f5f3d619735b6 1-9
+release_notes/fragments/23986.yaml
+  s_db502d23dd28d1::t_8f82e2685c8ded 1-14
+release_notes/fragments/24002.yaml
+  s_db502d23dd28d1::t_9010bd59f7b883 1-7
+release_notes/fragments/24007.yaml
+  s_db502d23dd28d1::t_33caf825782696 1-8
+release_notes/fragments/24013.yaml
+  s_db502d23dd28d1::t_c60e8c8275031a 1-8
+release_notes/fragments/24116.yaml
+  s_db502d23dd28d1::t_b38e630ec3d15b 1-10
+release_notes/fragments/24121.yaml
+  s_db502d23dd28d1::t_2a425d80ed9cd4 1-4
+release_notes/fragments/24124.yaml
+  s_db502d23dd28d1::t_1d9359810909e4 1-4
+release_notes/fragments/24179.yaml
+  s_db502d23dd28d1::t_13612f3c4a8688 1-4
+release_notes/fragments/24247.yaml
+  s_db502d23dd28d1::t_cb64e04baf9fc4 1-5
+release_notes/fragments/24261.yaml
+  s_db502d23dd28d1::t_ac456614c36667 1-9
+release_notes/fragments/24348.yaml
+  s_db502d23dd28d1::t_a13b641c01a1f7 1-6
+release_notes/fragments/24618.yaml
+  s_db502d23dd28d1::t_b59612307a1c72 1-13
+release_notes/fragments/24631.yaml
+  s_db502d23dd28d1::t_f082f2fd1db84c 1,6-9
+release_notes/fragments/24706.yaml
+  s_db502d23dd28d1::t_8e97467b3823e9 1-12
+release_notes/fragments/24768.yaml
+  s_db502d23dd28d1::t_3c863fdceb9272 1-12
+requirements-dev.txt
+  s_db502d23dd28d1::t_54d6948cfbeda7 21
+requirements-nightly.txt
+  s_db502d23dd28d1::t_ee5daf2ce86334 17
+requirements.txt
+  s_db502d23dd28d1::t_c6b93946b2fe07 16-19,35-36
+tests/e2e/common/glm53flash_comm_res.py
+  s_db502d23dd28d1::t_43d156f3cfb921 1-262
+tests/e2e/common/glm53flash_pd.py
+  s_db502d23dd28d1::t_a2fd7a738b7bac 1-79
+tests/e2e/common/glm53flash_pd_checks.py
+  s_db502d23dd28d1::t_5793698e775e87 1-144
+tests/e2e/common/multi_node/internal_dp/multi_node_config.py
+  s_db502d23dd28d1::t_796a233d73a415 200-202
+tests/e2e/common/multi_node/utils.py
+  s_db502d23dd28d1::t_0e8c07b6897499 124-138,142
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bgmv_expand.py
+  s_db502d23dd28d1::t_d333c0fb86c6f2 43,46
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_compressor_metadata.py
+  s_db502d23dd28d1::t_84ad2cf7bd7310 209-225,304-305
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hisparse_resolve_residency.py
+  s_db502d23dd28d1::t_2b6f20cdcbab90 608-609,611-613,623
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_engram_host_lookup.py
+  s_db502d23dd28d1::t_7074ef0ab8e122 1-79
+tests/e2e/nightly/single_node/ops/tilelang/__init__.py
+  s_db502d23dd28d1::t_d7f7b7edb876dc 1-3
+tests/e2e/pull_request/four_card/test_glm5_3_flash_pd.py
+  s_db502d23dd28d1::t_6a9dd4683bb7d6 1-338
+tests/e2e/pull_request/one_card/compile/test_aot_cache_restart.py
+  s_db502d23dd28d1::t_c81eedbd53a2af 1-120
+tests/e2e/pull_request/one_card/rlhf/state_transitions/c8_mxfp_camem_helper.py
+  s_db502d23dd28d1::t_6d12d45b28dd34 1-159
+tests/e2e/pull_request/one_card/rlhf/state_transitions/test_sleep_level2_reload.py
+  s_db502d23dd28d1::t_034562c02fe197 13-16,79-83
+tests/e2e/pull_request/one_card/rlhf/state_transitions/test_sleep_wake.py
+  s_db502d23dd28d1::t_0ad791e392afb6 43-48,64-65,121-125
+tests/e2e/pull_request/one_card/test_cpu_offloading.py
+  s_db502d23dd28d1::t_ba95bfbd809d53 175-181
+tests/e2e/pull_request/one_card/test_gdn_block_packed_states.py
+  s_db502d23dd28d1::t_b51ff86d4f826a 149-212
+tests/e2e/pull_request/one_card/test_mla_fp8_decode_layout_a5.py
+  s_db502d23dd28d1::t_00c62f6c9de49d 149-153
+tests/e2e/pull_request/two_card/model_runner_v2/test_mamba_prefix_cache_hit.py
+  s_db502d23dd28d1::t_25a13e3cf335ed 1-117
+tests/e2e/pull_request/two_card/ops/test_bgmv_expand.py
+  s_db502d23dd28d1::t_806b22dd1a9cac 43,46
+tests/ut/_310p/fused_moe/test_moe_mlp_310.py
+  s_db502d23dd28d1::t_ba569ccfbcc7ce 21,234-277
+tests/ut/_310p/ops/test_rotary_embedding_310.py
+  s_db502d23dd28d1::t_15be54a55f8656 86-121
+tests/ut/_310p/quantization/test_w8a8_static_310.py
+  s_db502d23dd28d1::t_bd5da2bb493921 154-190
+tests/ut/attention/test_dsa_v1.py
+  s_db502d23dd28d1::t_98cf17590bd8c2 1796,1798-1799,1805-1806,1816-1817,1820-1821,1829,1832
+tests/ut/attention/test_flashmla_dcp.py
+  s_db502d23dd28d1::t_47b1379f69aa86 316-323,354
+tests/ut/attention/test_indexer_kpool_tp_shard.py
+  s_db502d23dd28d1::t_041549ca6301e7 184-228
+tests/ut/attention/test_mla_layerwise_load_cpu.py
+  s_db502d23dd28d1::t_939cee66532470 46-48,62-63,315
+tests/ut/core/test_kv_cache_config_builder.py
+  s_db502d23dd28d1::t_6cb0db3f055bd0 150-159,161,183-191
+tests/ut/core/test_paired_sfa_cache.py
+  s_db502d23dd28d1::t_51ea2333d15ce2 334-387
+tests/ut/core/test_scheduler_lora_admission.py
+  s_db502d23dd28d1::t_bb7435b39b2198 1-104
+tests/ut/device/test_hardware_profile.py
+  s_db502d23dd28d1::t_18be4a3f99d829 63
+tests/ut/distributed/ascend_store/test_backend.py
+  s_db502d23dd28d1::t_3b8318cb72db09 1801,1807,1812,1815,1820
+tests/ut/distributed/ascend_store/test_dspark_prefix_cache.py
+  s_db502d23dd28d1::t_edfd2b45dfb726 52-53
+tests/ut/distributed/ascend_store/test_glm53_store.py
+  s_db502d23dd28d1::t_e0cbb79d3106e0 497,506,510-513,517,535,546,558,562,564-565,587
+tests/ut/distributed/ascend_store/test_mooncake_hybrid.py
+  s_db502d23dd28d1::t_24f02e5b2bcdd8 360,504
+tests/ut/distributed/ascend_store/test_mooncake_offload.py
+  s_db502d23dd28d1::t_24345215bba7fe 12,26,530-651
+tests/ut/distributed/ascend_store/test_mooncake_offload_put_conflicts.py
+  s_db502d23dd28d1::t_e1812043e8836b 1-93
+tests/ut/distributed/ascend_store/test_mooncake_pipeline.py
+  s_db502d23dd28d1::t_bb2584c5a7ab03 173
+tests/ut/distributed/ascend_store/test_mooncake_sliding_window_offload.py
+  s_db502d23dd28d1::t_d3764836947658 1-408
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_db502d23dd28d1::t_f6710bdb8aef64 52-56,162,180,925-1001,1228-1229,1231-1232,1235,1245,1694-1696,3270-3271,3287,3294,3315,3347,3369-3370,3790-3800,3805,3825,3829,3835,3846-3860,3862-3871,3891-3892,3911-3913,3919-3920,3943-3944,3954,3963-3964,3971-3972,3976-3981,3983,3985-3988,3990,3998-4000,4002,4004,4091,4149,4157-4158,4185,4187,4189-4190,4192-4194,4204-4205,5203-5221,5262-5263,5401-5403,5408
+tests/ut/distributed/ascend_store/test_reuse_publication_fence.py
+  s_db502d23dd28d1::t_3044f79b413932 15,17-21,28-48,77,80-82,84-88,96-97,102-107,109,117-118
+tests/ut/distributed/ascend_store/test_reuse_snapshot_blocks.py
+  s_db502d23dd28d1::t_2d12b813faf655 15,34,44,129-131,133,142,147-155,158,163,374-388
+tests/ut/distributed/ascend_store/test_shared_source_hooks.py
+  s_db502d23dd28d1::t_c14ef14c205067 187
+tests/ut/distributed/ascend_store/test_shared_source_layerwise.py
+  s_db502d23dd28d1::t_4429c6ed1854dc 105,257,304,565-568,728,808,843
+tests/ut/distributed/eplb/test_state.py
+  s_db502d23dd28d1::t_08b24d00b9dbd6 834-925
+tests/ut/distributed/test_moe_fault_tolerance.py
+  s_db502d23dd28d1::t_f0c9f6bfffe518 5,9-14,16-198
+tests/ut/e2e/test_resolve_nightly_tests.py
+  s_db502d23dd28d1::t_e0308f988bf068 1-150
+tests/ut/kv_offload/mooncake_v2/test_hisparse_pd.py
+  s_db502d23dd28d1::t_f1fa220e00c97d 27-45,146-196
+tests/ut/kv_offload/test_ascend_multi_connector.py
+  s_db502d23dd28d1::t_a45bd662b9e7d9 488-518
+tests/ut/kv_offload/test_pool_worker_pp_layer_count.py
+  s_db502d23dd28d1::t_7f1521afaddf7c 132,188-189,191-192
+tests/ut/kv_transfer/test_ascend_store_layerwise_lifecycle.py
+  s_db502d23dd28d1::t_63cc515751bff4 336
+tests/ut/lora/test_lora_ops.py
+  s_db502d23dd28d1::t_00a0d1ff69b09b 41,47,52,60,67,91,108
+tests/ut/model_loader/netloader/test_netloader.py
+  s_db502d23dd28d1::t_c1da6c4f4ed25c 180
+tests/ut/model_loader/netloader/test_netloader_utils.py
+  s_db502d23dd28d1::t_1a6f9596b8f1dc 18,37-44
+tests/ut/models/qwen4_exp/test_cache_reuse.py
+  s_db502d23dd28d1::t_ccabb7ae27b18b 25,40,102-103,110,113,115,117,194-196,198,205-216
+tests/ut/models/test_deepseek_v4_cache_config.py
+  s_db502d23dd28d1::t_52722c33e659b7 1-491
+tests/ut/models/test_engram_aicpu_init.py
+  s_db502d23dd28d1::t_a0f271bbd81ed3 61-62,75-76,87-93,96,123,131
+tests/ut/models/test_engram_defaults.py
+  s_db502d23dd28d1::t_834bd3c498ebac 28,34,40,45,50,55,59,65,71,77,82,90
+tests/ut/models/test_engram_shared_pool.py
+  s_db502d23dd28d1::t_0042e5811b114d 279-292,451,833-1065
+tests/ut/models/test_engram_shared_rdma.py
+  s_db502d23dd28d1::t_404afbd84e3bd6 31-34,37,195,238,259,448,592-743,985-1022
+tests/ut/models/test_engram_unified_dispatch.py
+  s_db502d23dd28d1::t_fc944895f7fe1b 17-18,28-33,44-48,55,70,97-98,114
+tests/ut/models/test_glm5next_cache_config.py
+  s_db502d23dd28d1::t_d8a458572b6326 357,359-362,366-369,373,634-706
+tests/ut/models/test_hybrid_block_size_contract.py
+  s_db502d23dd28d1::t_8fc6961b9b1d7f 1-167
+tests/ut/models/test_kimi_k3_pp_sp.py
+  s_db502d23dd28d1::t_4cdad399458d65 757
+tests/ut/models/test_kimi_recoverssm_config.py
+  s_db502d23dd28d1::t_c6a77654c71cfb 13,87,139-140,142-146,148
+tests/ut/models/test_kimi_spec_cpu_length_sync.py
+  s_db502d23dd28d1::t_778c728ef7dc60 56
+tests/ut/models/test_ple_shared_reuse.py
+  s_db502d23dd28d1::t_83ed7968a9e500 101,104,124-126,385,432-436
+tests/ut/models/test_qwen4_exp_cache_config.py
+  s_db502d23dd28d1::t_eb4787bf265baa 794,804-818,884,896,900,1077-1154,1297-1433
+tests/ut/models/test_step5_cache_config.py
+  s_db502d23dd28d1::t_a1f041d997eca2 377-405
+tests/ut/observability/test_ms_metrics_provider.py
+  s_db502d23dd28d1::t_424f17346ad6b6 144-189,231-240,1158-1209
+tests/ut/ops/test_fused_moe.py
+  s_db502d23dd28d1::t_0a9a603e7ad463 18,57-88
+tests/ut/ops/test_gdn_attn_builder.py
+  s_db502d23dd28d1::t_6fd63829b60348 3,548,558-563,1631-1681,1822,1831-1839,1842-1843,2773-2779,2781-2782,2800-2801,2803,2831,2857
+tests/ut/ops/test_gdn_mixed_batch.py
+  s_db502d23dd28d1::t_82eba1637980f9 700-711,734,736,749,753,755,896-899
+tests/ut/ops/test_linear_moe_gate_quant.py
+  s_db502d23dd28d1::t_a2ff4158af7281 1-169
+tests/ut/ops/test_moe_comm_method.py
+  s_db502d23dd28d1::t_1a9e0630404085 70
+tests/ut/ops/test_register_custom_ops.py
+  s_db502d23dd28d1::t_a95070859fa3cc 147-148,160,165-168
+tests/ut/ops/test_token_dispatcher.py
+  s_db502d23dd28d1::t_f15e4da532683a 26,105-107,109,161,221,224-234
+tests/ut/patch/platform/test_patch_kv_cache_coordinator.py
+  s_db502d23dd28d1::t_d08c24038975e2 42,84-85,90-91,96-100,185-208
+tests/ut/patch/platform/test_patch_mega_aot.py
+  s_db502d23dd28d1::t_54fa3ca8f823bd 1-94
+tests/ut/proxy/test_epd_proxy_image_probe.py
+  s_db502d23dd28d1::t_664170493406bc 1-107
+tests/ut/proxy/test_load_balance_proxy_layerwise_server.py
+  s_db502d23dd28d1::t_d7b5ae0305d3c9 121-125
+tests/ut/proxy/test_load_balance_proxy_layerwise_server_example.py
+  s_db502d23dd28d1::t_d7a09d0b15967c 1-288
+tests/ut/proxy/test_load_balance_proxy_server.py
+  s_db502d23dd28d1::t_7fcd30bfef626f 85-100,679-1060
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_db502d23dd28d1::t_f46f682005ac5c 11,427-484,488-489,492-502,842,844-846,852-855
+tests/ut/quantization/methods/kv_cache/test_hif8_c8.py
+  s_db502d23dd28d1::t_e95229d6eedb7e 120-151
+tests/ut/quantization/methods/kv_cache/test_kv_c8.py
+  s_db502d23dd28d1::t_2d6aecbb56ef0a 354-400
+tests/ut/quantization/methods/test_mxfp_c8.py
+  s_db502d23dd28d1::t_8e893c7c16de49 350-376
+tests/ut/quantization/methods/w4a4/test_w4a4_flatquant.py
+  s_db502d23dd28d1::t_b8947efd896d3a 218-251
+tests/ut/quantization/methods/w4a4/test_w4a4_mxfp4_flatquant_dynamic.py
+  s_db502d23dd28d1::t_555cc75f72c447 201-232
+tests/ut/quantization/methods/w4a8/test_w4a8.py
+  s_db502d23dd28d1::t_3ff899a173e179 234-264
+tests/ut/quantization/methods/w8a8/test_fp8_block.py
+  s_db502d23dd28d1::t_e3f3b92eabf946 296-352,457-491,709-733,873-895
+tests/ut/quantization/methods/w8a8/test_w8a8_mxfp8.py
+  s_db502d23dd28d1::t_4d2b24b808eaee 382-384,434
+tests/ut/quantization/methods/w8a8/test_w8a8_static.py
+  s_db502d23dd28d1::t_e9ec346b5ed403 189-240
+tests/ut/runtime_guard/test_action_executor.py
+  s_db502d23dd28d1::t_bbb6dd15136687 31-32,35,38,42-89
+tests/ut/runtime_guard/test_detectors_and_kv.py
+  s_db502d23dd28d1::t_8f9d2f1fd9d7d4 68,163-242,607-609,756-886,1313-1340,1415-1416,1418-1419,1510,1531-1532,1534-1535,1705-1788
+tests/ut/runtime_guard/test_review_regressions.py
+  s_db502d23dd28d1::t_277cc7894a3443 769,774-786,793,802-816,1313-1319,1629,1825,1885,1890-1891,1893,1905-1911,1933,1941-1990,2003-2009,2472,2900-2984
+tests/ut/spec_decode/test_autoregressive_draft_metadata.py
+  s_db502d23dd28d1::t_7744d49a41fa0a 35-37
+tests/ut/test_ascend_config.py
+  s_db502d23dd28d1::t_338aa7060684e8 66-69,73-79
+tests/ut/test_ascend_forward_context.py
+  s_db502d23dd28d1::t_e61a6be79b234d 558-575,610-686,831,833-840,844-845,868-871
+tests/ut/test_logger.py
+  s_db502d23dd28d1::t_d15688a19be439 16,209-264
+tests/ut/test_platform.py
+  s_db502d23dd28d1::t_4ea5c0f38889f2 24,41,886-917,1686-1757
+tests/ut/worker/test_attn_utils_v2.py
+  s_db502d23dd28d1::t_48d6fafd762881 1881-1897
+tests/ut/worker/test_idle_dummy_config.py
+  s_db502d23dd28d1::t_61bc20c7aba3c3 21-27
+tests/ut/worker/test_kv_cache_block_copy.py
+  s_db502d23dd28d1::t_b08bea21f1f00f 73-92
+tests/ut/worker/test_model_runner_v2.py
+  s_db502d23dd28d1::t_9d01cda903dbe7 45,2215-2222,2239-2316,2384
+tests/ut/worker/test_model_runner_v2_mamba.py
+  s_db502d23dd28d1::t_363637c0fd8683 1585-1690
+tests/ut/worker/test_spec_pp_cpu_counts.py
+  s_db502d23dd28d1::t_facf445909eb93 60
+tests/ut/worker/test_worker_discard.py
+  s_db502d23dd28d1::t_474e9c91f5d43d 23,26-29,32,55-58,173,191,199,224,242,267-399
+tests/ut/worker/test_worker_v1.py
+  s_db502d23dd28d1::t_fcc6d90f5dcfac 1093
+tests/ut/worker/v2/test_aclgraph.py
+  s_db502d23dd28d1::t_c899cafa1cd998 13-15,34,39-42,49-81,151,153-157,160-161,163-185,187-190,192-208
+tests/ut/worker/v2/test_eplb_load_collection_phase.py
+  s_db502d23dd28d1::t_e1ed26db297e7d 152,261-320
+tests/ut/worker/v2/test_speculator.py
+  s_db502d23dd28d1::t_c63575b7011b54 14,17,24-25,31,33-35,38-39,148-151,168-306,311,328,332-338,341-356,386-393,395-424,426-427,429-430,432-433,436-449,737-738,821-822,827-833
+vllm_ascend/_310p/fused_moe/fused_moe.py
+  s_db502d23dd28d1::t_a1588ac356852f 22,31,63-73
+vllm_ascend/_310p/ops/rotary_embedding.py
+  s_db502d23dd28d1::t_2c871e0c059f39 27,36-73,183-185,195-197,252-253,255-256,262
+vllm_ascend/_310p/quantization/methods/w8a8_static.py
+  s_db502d23dd28d1::t_c82c42b04776a7 22,81-86
+vllm_ascend/ascend_config.py
+  s_db502d23dd28d1::t_c8eabb0c99cfbc 460,470-486,491-498,1101-1102
+vllm_ascend/ascend_forward_context.py
+  s_db502d23dd28d1::t_f97ba13fc849eb 23,36,89-109,111-120,123,125,280-288,342-349,429-434,436,438,473,477-482,485,519-568,576,613-616
+vllm_ascend/attention/dsa_v1.py
+  s_db502d23dd28d1::t_48aa30e2489a8f 2681-2683,2695,2725,2760
+vllm_ascend/attention/gdn.py
+  s_db502d23dd28d1::t_7bcf811d26edd9 1007-1014
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_3eb29b9795e4f1 189-190,668,673-678,681,1054-1061
+vllm_ascend/attention/indexer_kpool.py
+  s_db502d23dd28d1::t_8391e80380808c 416-430,436-438
+vllm_ascend/core/dyntra_lb_scheduler.py
+  s_db502d23dd28d1::t_012f742cda72f5 688-689,694
+vllm_ascend/core/kv_cache_config_builder.py
+  s_db502d23dd28d1::t_855042d939fdd1 24-32,52,68-79,96-98,298,442,478-479,646-647
+vllm_ascend/core/recompute_scheduler.py
+  s_db502d23dd28d1::t_83bc5b44fac372 503-504,509
+vllm_ascend/device/hardware_profile.py
+  s_db502d23dd28d1::t_c7858453426bfa 454
+vllm_ascend/distributed/device_communicators/npu_communicator.py
+  s_db502d23dd28d1::t_b0c17a74d34da4 31,33-34,46,57-78,80-82,87-91,109,111-116
+vllm_ascend/distributed/eplb/eplb_state.py
+  s_db502d23dd28d1::t_004119f79a3b90 734-749
+vllm_ascend/distributed/kv_transfer/kv_p2p/hisparse_pd.py
+  s_db502d23dd28d1::t_d6cb9a4d755137 46-60,112-114,128-130,138-142,144-161,168-171,385-389,391-392,520-521,523-524
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/attention_fence.py
+  s_db502d23dd28d1::t_46837d4e3913c4 20,39,94,99-102
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/base.py
+  s_db502d23dd28d1::t_c65953b774a320 149
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/memcache_backend.py
+  s_db502d23dd28d1::t_c4e708bb40050c 498,508
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/dspark_prefix_cache.py
+  s_db502d23dd28d1::t_05c7f4f6418dbb 191-192,214,222
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/cache_planner.py
+  s_db502d23dd28d1::t_ccf1122f04b110 20,30,32-36,41,46,297-298,304,310-316
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/layerwise_cache_layout.py
+  s_db502d23dd28d1::t_5703587e477d84 32-37
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/metadata.py
+  s_db502d23dd28d1::t_3b5f41e3a5144a 16-22
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/planes/block_key_offload.py
+  s_db502d23dd28d1::t_43e548f971cef5 15,17-20,32-34,47-69,91-92,94-98,101-102,151-158,161-169,171-172,204-206,254-258,263-265
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/planes/gva.py
+  s_db502d23dd28d1::t_1895e3c116db5e 8,39,54-66,198,415,426-428,430-449,451-453,455-457,460-461,465-492,581
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/pool_worker.py
+  s_db502d23dd28d1::t_267687b02cc57c 62,113-119,161-165,654-664,678,1139,1144,1247-1260,1528-1529,1532-1533,1535-1537,1547-1551,1601-1604,1754-1755,1757,1768-1769,1817-1825,1844-1846,1848,1852-1853
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_db502d23dd28d1::t_7b748944d2b7da 467-471
+vllm_ascend/logger.py
+  s_db502d23dd28d1::t_b80157cf6a5213 263-266,268-274,324
+vllm_ascend/lora/lora_ops.py
+  s_db502d23dd28d1::t_6cdcb11e580d01 55,63,75,78,110,119,136,139
+vllm_ascend/model_loader/netloader/interaction/elastic.py
+  s_db502d23dd28d1::t_412659fa068319 226-231
+vllm_ascend/model_loader/netloader/netloader.py
+  s_db502d23dd28d1::t_a4c9f8b6719d3e 647,651
+vllm_ascend/model_loader/netloader/utils.py
+  s_db502d23dd28d1::t_7bf555a97abab8 47,49-57,63
+vllm_ascend/models/deepseek_v4/cache_config.py
+  s_db502d23dd28d1::t_d79acb4442cdbf 1-343
+vllm_ascend/models/deepseek_v4/cache_reuse.py
+  s_db502d23dd28d1::t_d5a6de3ff13a00 11,15-17
+vllm_ascend/models/deepseek_v4/indexer.py
+  s_db502d23dd28d1::t_cbe74974a643d2 554,601,635
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  s_db502d23dd28d1::t_6ab0ae1ba19a0f 60,121,137,255,259-266
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  s_db502d23dd28d1::t_56de7ce56607d8 286
+vllm_ascend/models/deepseek_v41/engram/partition.py
+  s_db502d23dd28d1::t_0226f793dea947 1-18
+vllm_ascend/models/deepseek_v41/engram/shared_host.py
+  s_db502d23dd28d1::t_a3e9ab4714eccc 40-42,63-65,102-108,117,128,155-159,163
+vllm_ascend/models/deepseek_v41/engram/shared_pool.py
+  s_db502d23dd28d1::t_680a253578aa7a 16-17,24-50,138-192,194-205,208-213,216-217,247,307,317-321,325-350,459-637
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_db502d23dd28d1::t_85f408fdd6fea0 27-28,236-245,255-257,277,283-301,307-308,425,430-589,648-651,670-671,674-676,702-703,708-712,821
+vllm_ascend/models/deepseek_v41/model.py
+  s_db502d23dd28d1::t_e7d892b0284f0a 17,147-149,1313,1322,1333,1339-1345,1348
+vllm_ascend/models/glm5next/cache_config.py
+  s_db502d23dd28d1::t_703692664a0e65 11,101-102,110,137-145,345-347,354
+vllm_ascend/models/glm5next/cache_reuse.py
+  s_db502d23dd28d1::t_26629d55cba9cc 14,17-26,30-37
+vllm_ascend/models/qwen4_exp/cache_config.py
+  s_db502d23dd28d1::t_32aeacebcb5695 7,22,629-649
+vllm_ascend/models/qwen4_exp/cache_reuse.py
+  s_db502d23dd28d1::t_4709928d29e106 23,32-45
+vllm_ascend/models/qwen4_exp/ple_embedding.py
+  s_db502d23dd28d1::t_c5818e5d67cc29 158-159,301,307,327
+vllm_ascend/models/qwen4_exp/qsa.py
+  s_db502d23dd28d1::t_30c1b2a0c2682a 822-838,840-843,846,950-953,956
+vllm_ascend/observability/ms_metrics/config/async_scheduling_metrics.yaml
+  s_db502d23dd28d1::t_5253eaa2fe3631 1-21
+vllm_ascend/observability/ms_metrics/handlers/async_scheduling.py
+  s_db502d23dd28d1::t_087c82a7776d0c 1-87
+vllm_ascend/observability/ms_metrics/handlers/common.py
+  s_db502d23dd28d1::t_7549b5130f613c 39-61,75,104-109
+vllm_ascend/observability/runtime_guard/action/actions.py
+  s_db502d23dd28d1::t_14f455f083aa75 114-117,123,127,130,142-146,149,187,198,210-213,253-262,265-270,272-273,277,290-294,316-318,357-370,522-526,541,587-594,598,664
+vllm_ascend/observability/runtime_guard/detector/token_repeat.py
+  s_db502d23dd28d1::t_11671023b0c151 131-139,271-278,287-298,301-310,322-325
+vllm_ascend/observability/runtime_guard/dump.py
+  s_db502d23dd28d1::t_d40deaa4771d01 454-459,465,468-479,490-525,531-537,540-543,576-585,606-615,630-642,645-646,649-666,926-927,932-934,946-953
+vllm_ascend/observability/runtime_guard/processor.py
+  s_db502d23dd28d1::t_1ee8579ffe18c5 28,187-190
+vllm_ascend/observability/runtime_guard/processor_dump.py
+  s_db502d23dd28d1::t_714d1ae38452e8 20,28,32,45-77,90-92,133-138,229-233,264-265,297-299,318-366,394,396-404,410-413,416,425-473,485-500
+vllm_ascend/observability/runtime_guard/report.py
+  s_db502d23dd28d1::t_7e394e4b696245 405,413-416,520-521
+vllm_ascend/observability/runtime_guard/state.py
+  s_db502d23dd28d1::t_380e0a21e207bc 271-276,278-282,284-285,287,290-316,324-326,328
+vllm_ascend/ops/fused_moe/fused_moe.py
+  s_db502d23dd28d1::t_e7bf6a36d6f038 34,391,416
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  s_db502d23dd28d1::t_9551e718d04948 23,26,30,288-289,333,408-414,420-429
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_db502d23dd28d1::t_b2d120a81f9212 31-36,439-441,573-581
+vllm_ascend/ops/fused_moe/token_dispatcher.py
+  s_db502d23dd28d1::t_6e50dd51d7b5c4 33,112,134
+vllm_ascend/ops/linear.py
+  s_db502d23dd28d1::t_5c40cc1c4c5995 31,50-55,642-690,720-721
+vllm_ascend/ops/register_custom_ops.py
+  s_db502d23dd28d1::t_e542aaf46b52ac 13,166,254,260-261,264-267
+vllm_ascend/ops/rotary_embedding.py
+  s_db502d23dd28d1::t_3618e34555461a 279-283
+vllm_ascend/ops/tilelang/README.md
+  s_db502d23dd28d1::t_89e61aa73cd645 1-36
+vllm_ascend/ops/tilelang/docs/tilelang_description_specification.md
+  s_db502d23dd28d1::t_6e105187555400 1-64
+vllm_ascend/ops/triton/docs/engram.md
+  s_db502d23dd28d1::t_dee9059a0f9e51 34-83
+vllm_ascend/ops/triton/engram_lookup.py
+  s_db502d23dd28d1::t_d0e531a2471e40 119,134
+vllm_ascend/patch/__init__.py
+  s_db502d23dd28d1::t_a9b965dea0ce5f 415-434
+vllm_ascend/patch/platform/__init__.py
+  s_db502d23dd28d1::t_5a0b335f1b262a 20
+vllm_ascend/patch/platform/patch_balance_schedule.py
+  s_db502d23dd28d1::t_9fcde656034db3 407-408,413
+vllm_ascend/patch/platform/patch_kv_cache_coordinator.py
+  s_db502d23dd28d1::t_b20b8377e4c98e 210
+vllm_ascend/patch/platform/patch_mega_aot.py
+  s_db502d23dd28d1::t_33238329cfe272 1-29
+vllm_ascend/platform.py
+  s_db502d23dd28d1::t_cf41ab31ff6f77 952,954,1010-1017,1031,1050-1052,1395-1406
+vllm_ascend/quantization/configs/modelslim_config.py
+  s_db502d23dd28d1::t_b47d0b7387995a 328,337-340,392-393,402,424,888-901,907
+vllm_ascend/quantization/methods/kv_cache/hif8_c8.py
+  s_db502d23dd28d1::t_7ec0966fdcc62e 5,85-90
+vllm_ascend/quantization/methods/kv_cache/kv_c8.py
+  s_db502d23dd28d1::t_64c4ad681faeba 5,62-63,65,67,69,71-72
+vllm_ascend/quantization/methods/kv_cache/mxfp_c8.py
+  s_db502d23dd28d1::t_18bbf06bd9fc3a 4,101-103
+vllm_ascend/quantization/methods/w4a4/w4a4_flatquant.py
+  s_db502d23dd28d1::t_8f10602e32be69 24,208-209
+vllm_ascend/quantization/methods/w4a4/w4a4_mxfp4_flatquant.py
+  s_db502d23dd28d1::t_90ea55fb0b3ee8 25,199-200
+vllm_ascend/quantization/methods/w4a8/w4a8.py
+  s_db502d23dd28d1::t_b5053de2bb68a7 26,28,332,374-375
+vllm_ascend/quantization/methods/w8a8/fp8_block.py
+  s_db502d23dd28d1::t_f0869fe1ccdff2 299-300,313-314,323-324,455,612-613,620,691
+vllm_ascend/quantization/methods/w8a8/w8a8_dynamic.py
+  s_db502d23dd28d1::t_a4d7df8ff904f9 28,330
+vllm_ascend/quantization/methods/w8a8/w8a8_mxfp8.py
+  s_db502d23dd28d1::t_3a70531fa15907 882-892
+vllm_ascend/quantization/methods/w8a8/w8a8_static.py
+  s_db502d23dd28d1::t_04d53aa1ff1729 23,139-144,153
+vllm_ascend/shared_engram.py
+  s_db502d23dd28d1::t_5d2fcb5b2e7308 22,35,37-40,46-49,53-56,63,66-75,87-89,98-99,109-112
+vllm_ascend/shared_engram_rdma.py
+  s_db502d23dd28d1::t_46066c0b36f709 20-21,44-45,56-57,73
+vllm_ascend/utils.py
+  s_db502d23dd28d1::t_25ac195c489f76 36,2054-2063,2073
+vllm_ascend/worker/sentinel/eplb_quant_schemes.py
+  s_db502d23dd28d1::t_952d14eaf252e6 22,171-178,208-209
+vllm_ascend/worker/sentinel/eplb_redistribute.py
+  s_db502d23dd28d1::t_cf399a68a9d776 11,35,259-264
+vllm_ascend/worker/sentinel/npu_worker_sentinel.py
+  s_db502d23dd28d1::t_c3cdc1f328712c 36,38,46,109,143-146,186-191,198,200-225,227-229,240-241,249-250,252-263,334-340
+vllm_ascend/worker/utils.py
+  s_db502d23dd28d1::t_65358340ea6bd4 42-46,123-130
+vllm_ascend/worker/v2/attn_utils.py
+  s_db502d23dd28d1::t_51081131cbfdff 859,861,864-865,869-870,875-876,878-889,2257
+vllm_ascend/worker/v2/eplb.py
+  s_db502d23dd28d1::t_2c343e5770558a 4-5,60-64,88,271-327
+vllm_ascend/worker/v2/model_runner.py
+  s_db502d23dd28d1::t_bd47231be59cce 159,205,709-718,721-740,1453-1457,1474,1671-1683,1695
+vllm_ascend/worker/v2/spec_decode/dflash/speculator.py
+  s_db502d23dd28d1::t_c39c26b317dac3 5-6,30,171
+vllm_ascend/worker/v2/spec_decode/draft_metadata.py
+  s_db502d23dd28d1::t_d36749dc9142de 1-41
+vllm_ascend/worker/v2/spec_decode/dspark/speculator.py
+  s_db502d23dd28d1::t_f7b12a2e752a4d 54-57,293
+vllm_ascend/worker/v2/spec_decode/target_dependent_ar/aclgraph.py
+  s_db502d23dd28d1::t_8831be5333c5dc 23-29,91-92,111-145,248
+vllm_ascend/worker/v2/spec_decode/target_dependent_ar/speculator.py
+  s_db502d23dd28d1::t_939572bf5d7eb6 44,52,61,209-215,218-223,230-231,466-481,527-530,657-659,664,686,693,814,846
+vllm_ascend/worker/v2/utils.py
+  s_db502d23dd28d1::t_5bbcc8dedeeb6b 3,116-129,140,158-159,165-166,169
+vllm_ascend/worker/worker.py
+  s_db502d23dd28d1::t_019ac46b2b3b01 437-440,487,1460-1466,1509-1514,1518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4bf3ab197c843ce935ee89608ee5279f07a04054",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
