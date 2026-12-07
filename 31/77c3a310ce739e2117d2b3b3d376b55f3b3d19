@@ -1,0 +1,20 @@
+tests/ut/ops/test_gdn_attn_builder.py
+  h_907d6dcf3dc57f 2964-2977
+vllm_ascend/attention/gdn_attn_builder.py
+  h_907d6dcf3dc57f 1731-1732,1774,1898,1926-1927,1931-1932,1935-1938,1941-1948
+vllm_ascend/ops/triton/mamba/gdn_prepare.py
+  h_907d6dcf3dc57f 158,167-168,184-200
+vllm_ascend/worker/v2/attn_utils.py
+  h_907d6dcf3dc57f 106,609-624,763,765,767-771,820-821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3177c3a310ce739e2117d2b3b3d376b55f3b3d19",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
