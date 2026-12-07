@@ -1,0 +1,22 @@
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_4b883d229188d1 1931-1932,1935-1938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0fb0859b90aa47d30f3c7659ff3ac70bcf9e031c",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d32f87d2d886a9": 31
+  }
+}
