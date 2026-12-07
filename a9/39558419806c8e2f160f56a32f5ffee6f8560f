@@ -1,0 +1,27 @@
+vllm_ascend/ops/triton/mamba/gdn_prepare.py
+  s_db502d23dd28d1::t_4a1aa01fef2bff 158,167-168,184-200
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_4a1aa01fef2bff 1731-1732,1774,1898,1926-1927,1935-1942
+vllm_ascend/worker/v2/attn_utils.py
+  s_db502d23dd28d1::t_4a1aa01fef2bff 106,609-624,763,765,767
+  s_db502d23dd28d1::t_adc0928b208927 768-771,820-821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a939558419806c8e2f160f56a32f5ffee6f8560f",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4a1aa01fef2bff": 31
+  }
+}
