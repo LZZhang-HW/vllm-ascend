@@ -14,6 +14,7 @@ from unittest.mock import Mock
 import pytest
 import torch
 
+from vllm_ascend import envs
 from vllm_ascend.utils import get_mamba_cache_mode
 
 
@@ -92,6 +93,7 @@ def runner_cls(mamba_state_cls):
 
     namespace = {
         "Parent": Parent,
+        "envs": envs,
         "MambaHybridModelState": mamba_state_cls,
         "get_mamba_cache_mode": get_mamba_cache_mode,
         "QWEN_FA3_TARGETS": {"Qwen3_5ForConditionalGeneration"},

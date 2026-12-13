@@ -99,6 +99,16 @@ env_variables: dict[str, Callable[[], Any]] = {
     # supports HiSparse. If not set, the default value is False, which keeps the
     # resolver for 3-step drafts. This variable is not sensitive.
     "VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3": lambda: _bool_env("VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3", False),
+    # "1": with speculative method "mtp" and the Glm5NextMTP draft, GLM-5.3-Flash stops copying the
+    # computed token counts of the batch to the host after each decode step, so the host thread
+    # does not wait for the copy. The attention builders of the target read the lengths on the
+    # device; the host keeps the upper bound of the scheduler. Requires every target attention
+    # layer to use SFA, the KPool indexer or GDN, and no pipeline or context parallelism, sparse
+    # KV offload, xlite or adaptive verification. "0" (default) keeps the copy and the wait.
+    # Bool, not sensitive.
+    "VLLM_ASCEND_GLM5_SKIP_SPEC_CPU_LENGTH_SYNC": lambda: _bool_env(
+        "VLLM_ASCEND_GLM5_SKIP_SPEC_CPU_LENGTH_SYNC", False
+    ),
 }
 
 # end-env-vars-definition

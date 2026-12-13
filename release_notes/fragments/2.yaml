@@ -1,0 +1,7 @@
+# Placeholder PR number: rename this file to <PR number>.yaml and set "pr" before opening the PR.
+pr: 2
+entries:
+  - category: performance
+    text: Added the environment variable VLLM_ASCEND_GLM5_SKIP_SPEC_CPU_LENGTH_SYNC (default off). When it is set to "1", GLM-5.3-Flash with MTP speculative decoding no longer copies the sequence lengths of the batch from the device to the host after every decode step, so the host thread does not wait for that copy. It applies only when every target attention layer uses SFA, the KPool indexer or GDN and the deployment uses no pipeline or context parallelism, sparse KV offload, xlite graph mode or adaptive verification; in all other cases the copy stays.
+    model: glm-5.3-flash
+    hardware: [A3]
