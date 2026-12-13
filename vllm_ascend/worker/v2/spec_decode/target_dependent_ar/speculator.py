@@ -40,6 +40,7 @@ from vllm.v1.worker.gpu.spec_decode.target_dependent_ar.speculator import (
 )
 from vllm.v1.worker.utils import AttentionGroup
 
+from vllm_ascend import envs
 from vllm_ascend.ascend_config import draft_config_context, get_ascend_config
 from vllm_ascend.attention.attention_v1 import AscendAttentionBackend, AscendAttentionState
 from vllm_ascend.attention.context_parallel.common_cp import CPKVScope
@@ -63,6 +64,24 @@ if TYPE_CHECKING:
     from vllm_ascend.worker.v2.model_states.default import AscendModelState
 
 logger = logging.getLogger(__name__)
+
+# Draft lengths for which the paged draft decode graph (draft layers that read
+# the resident KV pages directly) may be captured.
+_PAGED_DRAFT_VERIFIED_STEPS = 5
+_PAGED_DRAFT_OPT_IN_STEPS = 3
+
+
+def paged_draft_graph_enabled(num_speculative_steps: int) -> bool:
+    """Whether the paged draft decode graph may be captured for a draft length.
+
+    Five draft steps is the verified configuration and is always allowed. Three
+    draft steps is allowed only when ``VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3``
+    is set. Every other length keeps the resolver in the draft decode graph.
+    The environment variable is read once, when the speculator is created.
+    """
+    if num_speculative_steps == _PAGED_DRAFT_VERIFIED_STEPS:
+        return True
+    return num_speculative_steps == _PAGED_DRAFT_OPT_IN_STEPS and envs.VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3
 
 
 class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDependentARSpeculator):
@@ -99,7 +118,7 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
             vllm_config.attention_config.hisparse_config is not None
             and vllm_config.cache_config.cache_dtype == "int8"
             and self.speculative_config.method in ("mtp", "deepseek_mtp")
-            and self.num_speculative_steps == 5
+            and paged_draft_graph_enabled(self.num_speculative_steps)
         ):
             from vllm_ascend.attention.sfa_hisparse import supports_hisparse_resident_decode_graph
 

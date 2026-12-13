@@ -90,6 +90,15 @@ env_variables: dict[str, Callable[[], Any]] = {
     # Control the aclrtMemcpyBatchAsync compile path for KV cache offloading.
     # "1": force enable, "0": force disable, None: auto-detect from CANN headers.
     "VLLM_ASCEND_ENABLE_BATCH_MEMCPY": lambda: os.getenv("VLLM_ASCEND_ENABLE_BATCH_MEMCPY", None),
+    # HiSparse: also capture the paged draft decode graph when MTP speculative
+    # decoding drafts 3 tokens. In that graph the draft layers read the KV pages
+    # that are resident on the device directly, without the residency resolver.
+    # Drafts with 5 steps always get this graph. The graph is replayed only for
+    # batches whose context pages are all on the device; every other batch keeps
+    # the graph that runs the resolver. This works on every Ascend model that
+    # supports HiSparse. If not set, the default value is False, which keeps the
+    # resolver for 3-step drafts. This variable is not sensitive.
+    "VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3": lambda: _bool_env("VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3", False),
 }
 
 # end-env-vars-definition
