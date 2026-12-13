@@ -99,6 +99,18 @@ env_variables: dict[str, Callable[[], Any]] = {
     # supports HiSparse. If not set, the default value is False, which keeps the
     # resolver for 3-step drafts. This variable is not sensitive.
     "VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3": lambda: _bool_env("VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3", False),
+    # HiSparse: also capture a decode graph for batches whose context pages
+    # are not all on the device (the "offload" state). That graph fetches the
+    # missing KV rows from pinned host memory on the device, so such a batch
+    # replays one ACL graph instead of running the whole model operator by
+    # operator. It is replayed for uniform decode batches of the target model
+    # without LoRA that need no padding, which includes the verify batch of
+    # speculative decoding; draft steps and every other batch run as before.
+    # The step time then depends on how many rows are fetched. The graph is
+    # captured only with cudagraph_mode FULL_DECODE_ONLY and the paged HiSparse
+    # decode graphs enabled. "0" (the default) keeps the eager step. This
+    # variable is not sensitive.
+    "VLLM_ASCEND_HISPARSE_OFFLOAD_GRAPH": lambda: _bool_env("VLLM_ASCEND_HISPARSE_OFFLOAD_GRAPH", False),
     # "1": with speculative method "mtp" and the Glm5NextMTP draft, GLM-5.3-Flash stops copying the
     # computed token counts of the batch to the host after each decode step, so the host thread
     # does not wait for the copy. The attention builders of the target read the lengths on the

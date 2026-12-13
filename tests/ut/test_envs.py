@@ -80,6 +80,7 @@ class TestEnvVariables(TestBase):
             "VERBOSE": False,
             "VLLM_ASCEND_HISPARSE_PAGED_DRAFT_MTP3": False,
             "VLLM_ASCEND_GLM5_SKIP_SPEC_CPU_LENGTH_SYNC": False,
+            "VLLM_ASCEND_HISPARSE_OFFLOAD_GRAPH": False,
         }
         # Fail loudly if a boolean variable is added without covering it here.
         self.assertEqual(set(expected_defaults), self.boolean_vars)
