@@ -1,0 +1,18 @@
+docs/source/user_guide/feature_guide/hisparse.md
+  h_907d6dcf3dc57f 122-129
+tests/ut/models/test_glm5next_cache_config.py
+  h_907d6dcf3dc57f 240-321
+vllm_ascend/core/kv_cache_config_builder.py
+  h_907d6dcf3dc57f 146-155,390-393,453-454
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4936cf2cbde2a7e3a6606a731dded41953fd2dfd",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
