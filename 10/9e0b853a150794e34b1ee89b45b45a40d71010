@@ -1,0 +1,49 @@
+docs/source/user_guide/feature_guide/hisparse.md
+  s_db502d23dd28d1::t_7cf8c34e0d9260 72-74
+release_notes/fragments/23264.yaml
+  s_db502d23dd28d1::t_5ce17a913aff09 1-4
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_gdn_prepare.py
+  s_db502d23dd28d1::t_66be170b60a30f 5,228-294
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_db502d23dd28d1::t_397b410af10657 980-1060
+tests/ut/worker/test_attn_utils_v2.py
+  s_db502d23dd28d1::t_81b66ee9f8b4f3 4,2538-2589
+tests/ut/worker/test_v2_dummy_padding.py
+  s_db502d23dd28d1::t_77af01b394a57a 82-91
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_673669967a2163 44,1672-1673,1734,1770-1795,1855,1857-1858,1892-1932
+vllm_ascend/attention/sfa_hisparse.py
+  s_db502d23dd28d1::t_7e702730b09f9c 33,673-735,783,841-846
+vllm_ascend/hisparse/__init__.py
+  s_db502d23dd28d1::t_a1036230a4217e 6,9-11,40-52
+vllm_ascend/hisparse/host_mirror.py
+  s_db502d23dd28d1::t_2f7f57ddf265c6 9-13,152,158,185-186,199-222,366-380
+vllm_ascend/hisparse/worker.py
+  s_db502d23dd28d1::t_070cdccac5df41 21-37
+vllm_ascend/ops/triton/docs/gdn_prepare.md
+  s_db502d23dd28d1::t_697898c87f7fa8 21-25
+vllm_ascend/ops/triton/mamba/gdn_prepare.py
+  s_db502d23dd28d1::t_dc2bdf684d17fc 5,9,30,35,50,60-73,135-187,220,232-233,253-254,274-290
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_db502d23dd28d1::t_7a0ab9871c87da 50,91-92,117,122-143
+vllm_ascend/worker/v2/attn_utils.py
+  s_db502d23dd28d1::t_03946138b9af35 75,109,489-498,649-684,691-692
+vllm_ascend/worker/v2/model_runner.py
+  s_db502d23dd28d1::t_a424d0979540f3 962-963,980-990,1003-1004
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "109e0b853a150794e34b1ee89b45b45a40d71010",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
