@@ -1,0 +1,53 @@
+release_notes/fragments/23263.yaml
+  s_44792dacef5d9b::t_1c1f7ef6e149dc 1-4
+tests/ut/attention/test_kimi_hisparse_sfa.py
+  s_44792dacef5d9b::t_2f3c1ab7d6c004 115
+tests/ut/core/test_kv_cache_config_builder.py
+  s_db502d23dd28d1::t_78975ff66eef8a 215-272
+tests/ut/distributed/kv_transfer/test_hisparse_pcp_cpu.py
+  s_db502d23dd28d1::t_fe6ebfd527628c 462,468,501,573
+tests/ut/models/test_glm5next_kv_cache.py
+  s_44792dacef5d9b::t_7578ee30ed31a1 643,868,870,888-902,916
+vllm_ascend/attention/indexer_kpool.py
+  s_44792dacef5d9b::t_a93dd35fd8a793 331-334,351-363,751-754,803-809,814,901,936-937,1189,1201-1202,1209,1301,1350-1358
+vllm_ascend/attention/mla_v1.py
+  s_44792dacef5d9b::t_bba6b8b22cdabd 280
+vllm_ascend/core/kv_cache_interface.py
+  s_db502d23dd28d1::t_be192075335063 21,55-63
+vllm_ascend/hisparse/backend.py
+  s_db502d23dd28d1::t_b720981190be75 161,167-171
+vllm_ascend/hisparse/binding.py
+  s_db502d23dd28d1::t_240ffdb5f95245 16-22,31,36,115-120,154-155,185-186,231,244
+vllm_ascend/hisparse/c8.py
+  s_db502d23dd28d1::t_093ff2efe2b0d2 18-19,44-46,56-58,64-65,77-82
+vllm_ascend/hisparse/layout.py
+  s_db502d23dd28d1::t_3daff673bcf833 12,20,29-30,161-162,167-168,174-225,227-228,339-342
+vllm_ascend/models/glm5next/cache_config.py
+  s_db502d23dd28d1::t_9a8418ea4c4b4e 323,401
+vllm_ascend/models/glm5next/kv_cache.py
+  s_44792dacef5d9b::t_5bbcf7c6576d7e 10,106-110,122-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "99928645b08b215455a875c8ec7b349f1444e4ae",
+  "prompts": {},
+  "sessions": {
+    "s_44792dacef5d9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ce4-a311-7043-b084-08d80feb5814",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    },
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
