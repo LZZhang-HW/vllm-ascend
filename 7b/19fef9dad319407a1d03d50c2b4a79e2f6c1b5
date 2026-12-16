@@ -1,0 +1,27 @@
+docs/source/user_guide/feature_guide/hisparse.md
+  s_db502d23dd28d1::t_3e0fceb2887691 106-109
+tests/ut/models/test_glm5next_cache_config.py
+  s_db502d23dd28d1::t_06a02ab7d7d597 236-238,241-242,244-281,283-319
+vllm_ascend/core/kv_cache_config_builder.py
+  s_db502d23dd28d1::t_60589badf80f6c 191-192,199,204-211,311
+vllm_ascend/hisparse/layout.py
+  s_db502d23dd28d1::t_ec6f054883d43c 203-204
+vllm_ascend/patch/platform/patch_flash_hisparse.py
+  s_db502d23dd28d1::t_210f7c4da2689a 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7b19fef9dad319407a1d03d50c2b4a79e2f6c1b5",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
