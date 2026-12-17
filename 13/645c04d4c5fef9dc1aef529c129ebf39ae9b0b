@@ -1,0 +1,19 @@
+csrc/attention/hisparse_resolve_residency/op_kernel/hisparse_resolver_kernel.h
+  s_db502d23dd28d1::t_3db791990b112b 204-208,284-299,307-315,463-472,475-485,503-517,521-522,524-525
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "13645c04d4c5fef9dc1aef529c129ebf39ae9b0b",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
