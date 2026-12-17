@@ -1,0 +1,27 @@
+tests/ut/worker/test_v2_dummy_padding.py
+  s_db502d23dd28d1::t_4b5b98c80439ed 92-125
+vllm_ascend/attention/sfa_hisparse.py
+  s_db502d23dd28d1::t_dea6c3a0eb5822 33-38,690-692
+vllm_ascend/hisparse/__init__.py
+  s_db502d23dd28d1::t_a061f747f836d6 5-6,14
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_db502d23dd28d1::t_f9c0fe654eea82 50-54,96-97,204-221,243,245-250,252,266-267,269-270
+vllm_ascend/worker/worker.py
+  s_db502d23dd28d1::t_05783dcba6ff16 547-552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3019566658a91b53747af35d2a5ed568211f7d4f",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
