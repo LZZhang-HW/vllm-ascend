@@ -1,0 +1,23 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_gdn_prepare.py
+  s_db502d23dd28d1::t_a5e1e2da18ac2f 230-231,239,246-247,260-261,299-303
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_a2613eaf8ec63c 1737-1746,1749,1866
+vllm_ascend/ops/triton/mamba/gdn_prepare.py
+  s_db502d23dd28d1::t_ea93fbdba81d26 41,83,222,266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "46476cd322da26d5e7a4e1b92f3aec45b1c5fd67",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
