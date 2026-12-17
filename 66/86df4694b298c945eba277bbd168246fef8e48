@@ -1,0 +1,38 @@
+csrc/attention/fused_sparse_attention_overlap/README.md
+  h_907d6dcf3dc57f 28-35,50-55
+csrc/attention/fused_sparse_attention_overlap/fused_sparse_attention_overlap_torch_adpt.h
+  h_907d6dcf3dc57f 4,8-9,12-39,41-42,45-76
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_kernel/arch35/hisparse_c8_plan.h
+  h_907d6dcf3dc57f 1-32,34-50,60-70,72-81,88,89-90,92,95-99,105-124,126-164
+csrc/attention/kv_quant_sparse_flash_attention_vllm/kv_quant_sparse_flash_attention_vllm_torch_adpt.h
+  h_907d6dcf3dc57f 19,135,148-149,170
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_host/kv_quant_sparse_flash_attention_vllm_def.cpp
+  h_907d6dcf3dc57f 67-76,159-168
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_host/kv_quant_sparse_flash_attention_vllm_tiling.cpp
+  h_907d6dcf3dc57f 518-520,652-656,672-684,687-699,702-703,705-711
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_host/kv_quant_sparse_flash_attention_vllm_tiling.h
+  h_907d6dcf3dc57f 37-38,181-183,373-375
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_kernel/arch35/kv_quant_sparse_flash_attention_vllm_kernel_mla.h
+  h_907d6dcf3dc57f 141,162
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_kernel/arch35/kv_quant_sparse_flash_attention_vllm_service_vector_mla.h
+  h_907d6dcf3dc57f 59-61,92-97,135-140,188-189,564-566,601,614-645,649-662,667-668,672-674,676-677,679,681-682,686-690,692,695,698,700,706-709,713-715,723-735,1054-1056
+csrc/attention/kv_quant_sparse_flash_attention_vllm/op_kernel/kv_quant_sparse_flash_attention_vllm.cpp
+  h_907d6dcf3dc57f 36,51-52,77,125,141-142,147-148,158-159,166-167,199,209-210
+csrc/torch_binding.cpp
+  h_907d6dcf3dc57f 151-162,2951-2952,3336-3341
+csrc/torch_binding_meta.cpp
+  h_907d6dcf3dc57f 1620-1629,1804
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_fused_sparse_attention_overlap.py
+  h_907d6dcf3dc57f 4,11-12,314-317,318,320-345,352-354,355-381,382,385-404,409-415,417-425,432-439,441-445,447-450
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6686df4694b298c945eba277bbd168246fef8e48",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
