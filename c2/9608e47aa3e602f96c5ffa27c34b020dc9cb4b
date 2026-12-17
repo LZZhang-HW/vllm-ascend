@@ -1,0 +1,50 @@
+csrc/attention/hisparse_resolve_residency/hisparse_resolve_residency_torch_adpt.h
+  h_907d6dcf3dc57f 69,94-101,104,127
+csrc/attention/hisparse_resolve_residency/op_host/hisparse_resolve_residency_def.cpp
+  h_907d6dcf3dc57f 43
+csrc/attention/hisparse_resolve_residency/op_host/hisparse_resolve_residency_tiling.cpp
+  h_907d6dcf3dc57f 45,160,162,165-168,169-175,188,189
+csrc/attention/hisparse_resolve_residency/op_host/hisparse_resolve_residency_tiling.h
+  h_907d6dcf3dc57f 40
+csrc/attention/hisparse_resolve_residency/op_kernel/hisparse_resolve_residency.cpp
+  h_907d6dcf3dc57f 183-193,195
+csrc/attention/hisparse_resolve_residency/op_kernel/hisparse_resolver_kernel.h
+  h_907d6dcf3dc57f 23-24,103,105,107-127,135,141-142,152-154,180,183-186,191,228,291,358,380-381,383,406,435-436,438,529,542-543,566-567,574-576,589-590,601,626-630,633-634,637-639,641,656,661,668-670
+csrc/attention/hisparse_resolve_residency/op_kernel/resolver_scratch.h
+  h_907d6dcf3dc57f 7-8,9-17
+csrc/torch_binding.cpp
+  h_907d6dcf3dc57f 2949-2950
+csrc/torch_binding_meta.cpp
+  h_907d6dcf3dc57f 1618
+release_notes/fragments/23973.yaml
+  h_907d6dcf3dc57f 1-4
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hisparse_resolve_residency.py
+  h_907d6dcf3dc57f 22-24,279-282,284-285,295-305,307-346,356-362,428-489,491,493-496,497-527,529-549,552-563,565,567-631,633-642
+tests/ut/attention/test_kimi_hisparse_sfa.py
+  h_907d6dcf3dc57f 114
+tests/ut/device/test_hardware_profile.py
+  h_907d6dcf3dc57f 137
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  h_907d6dcf3dc57f 584,1102,1136-1147,1242-1252,1254-1271,1274-1282,1284-1292,1295,1306-1308,1309-1310,1313-1343,1345-1349,1357-1361,1371-1391,1395-1401,1404,1408,1411-1413,1416,1421,1422,1424-1433,1440,1444,1453-1455,1458-1459,1461,1464-1468,1481,1482,1501-1519,1525-1528,1529-1548,1563-1566,1568-1573,1575-1578
+tests/ut/distributed/kv_transfer/test_hisparse_pcp_cpu.py
+  h_907d6dcf3dc57f 570
+vllm_ascend/attention/sfa_hisparse.py
+  h_907d6dcf3dc57f 15,33,269,473-474,498-499,501-503,615-626,630-631,658-659,663-664,849-870,894-896,898-902,907-908,911-922,924,926,928-933,935,946
+vllm_ascend/device/hardware_profile.py
+  h_907d6dcf3dc57f 131-132,584
+vllm_ascend/hisparse/ascend_hisparse_cache_handle.py
+  h_907d6dcf3dc57f 1-4,6-7,9-11,12,22-24,26,28-41,77-80,82-91,93-96,99-107,140-141,143-151,154-173
+vllm_ascend/hisparse/cache_ops.py
+  h_907d6dcf3dc57f 34-35,64-66,138,169,253-254,271-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c29608e47aa3e602f96c5ffa27c34b020dc9cb4b",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
