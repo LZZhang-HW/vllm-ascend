@@ -1,0 +1,21 @@
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_88e13689fddc21::t_7bd74c7f1a1d97 1149-1151,1155-1160,1203-1212
+vllm_ascend/attention/sfa_hisparse.py
+  s_88e13689fddc21::t_2bba0c55a41e27 710,716-719,725,736-739,742,748,865
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b8ffe2d451e77d31465b7c059d59cd0f2bbd1a9e",
+  "prompts": {},
+  "sessions": {
+    "s_88e13689fddc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2840d-5208-77a2-8e6d-f00d19501e1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
