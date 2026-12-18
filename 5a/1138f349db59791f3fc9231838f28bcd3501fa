@@ -1,0 +1,40 @@
+csrc/attention/hisparse_resolve_residency/hisparse_resolve_residency_torch_adpt.h
+  h_907d6dcf3dc57f 96-101,104
+csrc/attention/hisparse_resolve_residency/op_host/hisparse_resolve_residency_tiling.cpp
+  h_907d6dcf3dc57f 169-174,187,188
+csrc/attention/hisparse_resolve_residency/op_kernel/hisparse_resolver_kernel.h
+  h_907d6dcf3dc57f 23-24,103,105,107-127,135,141-142,152-154,180,183-186,191,228,291,358,380-381,383,406,435-436,438,529,542-543,566-567,574-576,589-590,601,626-630,633-634,637-639,641,656,661,668-670
+csrc/attention/hisparse_resolve_residency/op_kernel/resolver_scratch.h
+  h_907d6dcf3dc57f 7-8,9-17
+release_notes/fragments/23973.yaml
+  h_907d6dcf3dc57f 1-4
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hisparse_resolve_residency.py
+  h_907d6dcf3dc57f 22-24,279-282,284-285,295-305,307-310,312-338,339-345,355-361,426-487,489,491-494,495-525,527-547,550-561,563,565-580,583-609,610-629,631-640
+tests/ut/attention/test_kimi_hisparse_sfa.py
+  h_907d6dcf3dc57f 114
+tests/ut/device/test_hardware_profile.py
+  h_907d6dcf3dc57f 139
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  h_907d6dcf3dc57f 1154-1165,1267-1277,1279-1296,1299-1307,1309-1317,1320,1331-1333,1334-1335,1338-1368,1370-1374,1382-1386,1396-1416,1420-1426,1429,1433,1436-1437,1441,1446,1447,1449-1458,1465,1469,1478-1480,1483-1484,1486,1489-1493,1506,1507,1526-1544,1550-1553,1554-1573,1588-1591,1593-1598,1600-1603
+tests/ut/distributed/kv_transfer/test_hisparse_pcp_cpu.py
+  h_907d6dcf3dc57f 577
+vllm_ascend/attention/sfa_hisparse.py
+  h_907d6dcf3dc57f 15,34,264,468-469,493-494,496-498,610-621,625-626,653-654,658-659,844-865,891-893,895-899,904-905,908-919,921,923,925-930,932,943
+vllm_ascend/device/hardware_profile.py
+  h_907d6dcf3dc57f 131-132,590
+vllm_ascend/hisparse/ascend_hisparse_cache_handle.py
+  h_907d6dcf3dc57f 1-4,6-7,9-11,12,22-24,26,32-45,80-83,85-94,96-99,102-110,143-144,146-154,157-176
+vllm_ascend/hisparse/cache_ops.py
+  h_907d6dcf3dc57f 34-35,144,175,259-260,277-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a1138f349db59791f3fc9231838f28bcd3501fa",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
