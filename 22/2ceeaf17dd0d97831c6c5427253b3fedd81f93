@@ -1,0 +1,23 @@
+release_notes/fragments/24049.yaml
+  s_44792dacef5d9b::t_468c7c345cbc91 1-5
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_44792dacef5d9b::t_c2a49ccc2b488d 1072-1074,1077-1083,1085,1090-1093,1109-1113,1122,1141
+vllm_ascend/attention/sfa_hisparse.py
+  s_44792dacef5d9b::t_6332079f360cbe 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "222ceeaf17dd0d97831c6c5427253b3fedd81f93",
+  "prompts": {},
+  "sessions": {
+    "s_44792dacef5d9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ce4-a311-7043-b084-08d80feb5814",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
