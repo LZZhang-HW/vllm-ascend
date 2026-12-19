@@ -1,0 +1,18 @@
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  h_907d6dcf3dc57f 619,651-653,661-664,666,1235-1292
+vllm_ascend/attention/sfa_hisparse.py
+  h_907d6dcf3dc57f 219-241,851-866
+vllm_ascend/hisparse/cache_ops.py
+  h_907d6dcf3dc57f 161,164,171,176,311-312,331-333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c554eeaef3dc297259c7b499326cf7688a490712",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
