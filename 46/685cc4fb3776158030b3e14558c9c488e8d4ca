@@ -1,0 +1,33 @@
+docs/source/user_guide/feature_guide/hisparse.md
+  s_88e13689fddc21::t_3d78cc67f5e33a 13-31
+release_notes/fragments/23973.yaml
+  s_88e13689fddc21::t_231b22a0f88e31 1-5
+tests/ut/device/test_hardware_profile.py
+  s_88e13689fddc21::t_dc44aea8a29a12 139
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_88e13689fddc21::t_08ff0f805ea4bd 551,566-567,581,587,605-667,1096,1158-1312
+vllm_ascend/attention/sfa_hisparse.py
+  s_88e13689fddc21::t_d47366d46fac37 6,34,222-223,261-272,535-548,550-553,583-588,624,634,801-813,816,824,826
+vllm_ascend/device/hardware_profile.py
+  s_88e13689fddc21::t_15aa2b33125f05 131-132,590
+vllm_ascend/hisparse/backend.py
+  s_88e13689fddc21::t_4690e3a09dc65c 22,48,52-66,207-208
+vllm_ascend/hisparse/cache_ops.py
+  s_88e13689fddc21::t_1de684d913f5bc 12,35-50,66-73,86-87,159-173,287-291,306-311,335,344-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "46685cc4fb3776158030b3e14558c9c488e8d4ca",
+  "prompts": {},
+  "sessions": {
+    "s_88e13689fddc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2840d-5208-77a2-8e6d-f00d19501e1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
