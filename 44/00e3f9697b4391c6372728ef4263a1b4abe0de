@@ -1,0 +1,14 @@
+csrc/attention/hisparse_resolve_residency/op_kernel/hisparse_resolver_kernel.h
+  h_907d6dcf3dc57f 582,601-611,621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4400e3f9697b4391c6372728ef4263a1b4abe0de",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
