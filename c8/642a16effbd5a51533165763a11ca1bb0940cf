@@ -1,0 +1,20 @@
+docs/source/user_guide/feature_guide/hisparse.md
+  h_907d6dcf3dc57f 16-18
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  h_907d6dcf3dc57f 1181,1225-1227,1233-1288,1343,1353-1354,1356,1360,1362,1365,1367
+vllm_ascend/attention/sfa_hisparse.py
+  h_907d6dcf3dc57f 219-234,238-239,279,285-293,556,558,574,824-825,836-838
+vllm_ascend/hisparse/backend.py
+  h_907d6dcf3dc57f 53,207-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c8642a16effbd5a51533165763a11ca1bb0940cf",
+  "prompts": {},
+  "humans": {
+    "h_907d6dcf3dc57f": {
+      "author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
