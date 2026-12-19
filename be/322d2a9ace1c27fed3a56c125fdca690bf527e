@@ -1,0 +1,25 @@
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_88e13689fddc21::t_0fe088ad5d2daf 568,1188-1206,1208-1210,1213-1214,1216-1217,1220-1226,1228-1242,1244-1250,1301,1320-1321,1323-1333,1410,1423,1425-1426,1469,1482,1484-1485,1499,1530,1537,1558,1593-1594,1607-1609
+vllm_ascend/attention/sfa_hisparse.py
+  s_88e13689fddc21::t_38aa7184432aaa 230-246,303-306,495-499,869
+vllm_ascend/hisparse/ascend_hisparse_cache_handle.py
+  s_88e13689fddc21::t_5c1c016cee4afa 6,13,16,20-23,29-33,67
+vllm_ascend/hisparse/backend.py
+  s_88e13689fddc21::t_08568bea8000cc 22,48,52-79,220-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "be322d2a9ace1c27fed3a56c125fdca690bf527e",
+  "prompts": {},
+  "sessions": {
+    "s_88e13689fddc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2840d-5208-77a2-8e6d-f00d19501e1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
