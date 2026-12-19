@@ -1,0 +1,37 @@
+tests/ut/distributed/kv_transfer/test_hisparse_foundation_cpu.py
+  s_88e13689fddc21::t_1d39fc4a8acef4 1190-1195,1197,1212-1215,1220-1230,1232-1236,1238-1240,1242-1243,1250-1252,1254,1326,1399-1401,1404,1441,1444,1450,1468,1486,1490-1491,1493-1494,1577,1594,1597-1603,1606-1610,1615-1618
+  s_88e13689fddc21::t_f97ec19580a48f 1487
+  s_88e13689fddc21::t_2ae37966d4fb7d 1249,1253
+  s_88e13689fddc21::t_eb3cd12e8665d1 1512-1514
+  s_88e13689fddc21::t_5838752a47c3c1 1091,1198,1244-1247,1327-1329,1433-1435,1460,1467,1492,1496,1593,1595-1596,1604,1611-1614
+  s_88e13689fddc21::t_74bb2e50f9d8bd 1427,1522,1584,1586-1590,1605
+tests/ut/distributed/kv_transfer/test_hisparse_pcp_cpu.py
+  s_88e13689fddc21::t_cb4d3ff5ae59c5 281-282
+vllm_ascend/hisparse/ascend_hisparse_cache_handle.py
+  s_88e13689fddc21::t_2ae37966d4fb7d 62-63,65-67,71-72
+  s_88e13689fddc21::t_74bb2e50f9d8bd 64
+vllm_ascend/attention/sfa_hisparse.py
+  s_88e13689fddc21::t_2ae37966d4fb7d 151-152,158,274-275,471-475,478,480,482-483,485,623-626,795
+  s_88e13689fddc21::t_5838752a47c3c1 180-182
+  s_88e13689fddc21::t_74bb2e50f9d8bd 476-477,479,481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c66e84970b75b0c5558ca769e2d7273f8a3bac18",
+  "prompts": {},
+  "sessions": {
+    "s_88e13689fddc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2840d-5208-77a2-8e6d-f00d19501e1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3dff944a23a8cf": 1,
+    "t_dc2fbf4daba415": 1
+  }
+}
