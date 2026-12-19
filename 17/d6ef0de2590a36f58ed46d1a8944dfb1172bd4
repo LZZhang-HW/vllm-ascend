@@ -1,0 +1,35 @@
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_host/fused_sparse_attention_overlap_c8_tiling.cpp
+  s_88e13689fddc21::t_0eb9863c91d041 14-15,19-24,26-27
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/c8_common_arch35.h
+  s_88e13689fddc21::t_2fdb7a13dbcac5 75-77
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/c8_kernel_mla.h
+  s_88e13689fddc21::t_3e649b1b5653f4 36-39,55-57,59,68-71,87,101-113,116,118-121,123-124,130,132,152-153,178,182-188,191-193,196-208,210,212-227,230-233,235,238-241,243,247
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/c8_kvcache.h
+  s_88e13689fddc21::t_fee300dc7700d8 21-25,27-28,30-34,36,39,42-44,46-51,53
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/c8_service_cube_mla.h
+  s_88e13689fddc21::t_71248ffb754149 70,83-84,97,99,114,125,127,130-133,137,139,154,171,203,213-214,226
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/c8_service_vector_mla.h
+  s_88e13689fddc21::t_35cca925412126 51,62-65,70,75-76,78,86-87,90-91,95,107,118,120,122,140,160-161,172-173,197-199,201-202,204,206-207,211,215-216,218,221-222,224-225,229,232,352,356,361,364,367-368,383-384,391,400-401,403-409,412-413,419-420,425-426,428,434,441,443,447-449,451,463,498-499,501,543,549-550,591-592,628-629,645,672,675,677,685-686,697,699,706-707,711-726,728-738,741-742,745,758-760,762,768-769,773,781-783,789-790,801-802,809,813,819,821-822,825-826,855,868,875,879-880,882,884-886
+csrc/attention/fused_sparse_attention_overlap/arch35/fused_sparse_attention_overlap_c8/op_kernel/fused_sparse_attention_overlap_c8.cpp
+  s_88e13689fddc21::t_5dbec909e3e292 21-22,24-25,33-34
+csrc/torch_binding.cpp
+  s_88e13689fddc21::t_4829b801ec1a4d 158-163
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_fused_sparse_attention_overlap.py
+  s_88e13689fddc21::t_9814a0baf89d2b 317-320,322-324,336-339,348-349,354-362,370,384-390,397,419,466-467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "17d6ef0de2590a36f58ed46d1a8944dfb1172bd4",
+  "prompts": {},
+  "sessions": {
+    "s_88e13689fddc21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2840d-5208-77a2-8e6d-f00d19501e1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
