@@ -1,0 +1,22 @@
+vllm_ascend/worker/v2/attn_utils.py
+  s_db502d23dd28d1::t_e2c66940d192e2 499,508-529,673-677,702-713
+  s_db502d23dd28d1::t_fe1c54f5183c51 718-719
+tests/ut/worker/test_attn_utils_v2.py
+  s_db502d23dd28d1::t_4731383d6dd33b 2538-2541,2553-2559,2562-2565,2568-2569,2577-2579,2586-2587,2592-2595,2600-2607
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d4a922b69423c76459da262f312ec16b68f29086",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
