@@ -1,0 +1,21 @@
+tests/ut/ops/test_gdn_attn_builder.py
+  s_db502d23dd28d1::t_67dc1ba27b64a9 920-955
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_040a6b13b90dbc 44,1673,1780-1807,1838,1904-1905
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "86157efacc4bb0ed184334efde18809fd2eb1c42",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
