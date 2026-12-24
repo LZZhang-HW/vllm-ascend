@@ -1,0 +1,23 @@
+tests/ut/core/test_kv_cache_config_builder.py
+  s_db502d23dd28d1::t_ad41ccce02dacd 248-253,255-256,258-259,263-264,276
+vllm_ascend/hisparse/layout.py
+  s_db502d23dd28d1::t_7beb7cdf52b85c 195-196,208-209
+vllm_ascend/models/glm5next/cache_config.py
+  s_db502d23dd28d1::t_1ddbf9ff87df7e 323,401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ccf5cb81a22f18bd086cdc0ac359d49be053acfc",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
