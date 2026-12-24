@@ -1,0 +1,27 @@
+tests/ut/ops/test_gdn_attn_builder.py
+  s_db502d23dd28d1::t_48ed82da747c3a 3064-3109
+tests/ut/worker/test_model_runner_v2_mamba.py
+  s_db502d23dd28d1::t_164118806d7a84 1593-1605
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_37900cd1b27e60 410,1406-1407,1415-1417,1483,1970-1971,1977-1979
+vllm_ascend/models/glm5next/gdn_metadata.py
+  s_db502d23dd28d1::t_570d60de6e22af 9-11
+vllm_ascend/worker/v2/model_states/mamba_hybrid.py
+  s_db502d23dd28d1::t_abd3d812b9f643 28,51,53,69-70,76,78-80,90-93,100-101,594-595,625-643,647-656,662-673
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eec0a9f3eeacdf36626022c94e0e3d40c35b98b8",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
