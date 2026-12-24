@@ -1,0 +1,25 @@
+tests/ut/worker/test_attn_utils_v2.py
+  s_db502d23dd28d1::t_4731383d6dd33b 2540-2541,2559,2562-2565,2568-2569,2577-2579,2586-2587,2600-2607
+vllm_ascend/worker/v2/attn_utils.py
+  s_db502d23dd28d1::t_e2c66940d192e2 499,509-526,702-713
+tests/ut/ops/test_gdn_attn_builder.py
+  s_db502d23dd28d1::t_67dc1ba27b64a9 920-955
+vllm_ascend/attention/gdn_attn_builder.py
+  s_db502d23dd28d1::t_040a6b13b90dbc 44,1673,1780-1807,1838,1904-1905
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "64b4359dd1d4d7b80448710d0bd419f9a5a311ad",
+  "prompts": {},
+  "sessions": {
+    "s_db502d23dd28d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f41c-c188-7390-8a31-ce4a30949f1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nlf02300129 <nlf02300129@antgroup.com>"
+    }
+  }
+}
